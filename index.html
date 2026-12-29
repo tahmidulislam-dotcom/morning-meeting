@@ -113,12 +113,26 @@ function renderAll() {
       return `<tr><td>${esc(sb)}</td><td class="num">${f&&f.audits?fmt0(f.audits):'—'}</td><td class="num">${f&&f.audits?fmt(f.avg_score):'—'}</td><td class="num">${f&&f.audits?fmt0(f.places_total):'—'}</td><td>${f&&f.last_audit?f.last_audit:'—'}</td></tr>`; }).join('');
     html += section('5S Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Audits</th><th class="num">Average score</th><th class="num">Audit places</th><th>Last audit</th></tr>${rows}</table><p class="notes">Select a single SBU to see which audit places were audited.</p>`);
   }
-  rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
-    return `<tr><td>${esc(sb)}</td><td class="num">${q&&q.tests?fmt0(q.tests):'—'}</td><td class="num">${q&&q.tests?fmt0(q.pass):'—'}</td><td class="num">${q&&q.tests?fmt0(q.fail):'—'}</td><td class="num">${q&&q.tests?fmt(q.pass_pct)+'%':'—'}</td><td class="num">${q&&q.tests?fmt0(q.machines_total):'—'}</td></tr>`; }).join('');
-  html += section('QCP Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th><th class="num">Section/Machines</th></tr>${rows}</table><p class="notes">Select a single SBU to see section/machine and test parameter detail.</p><p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`);
-  rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
-    return `<tr><td>${esc(sb)}</td><td class="num">${k?fmt0(k.cards):'—'}</td><td class="num">${k?fmt0(k.completed):'—'}</td><td class="num">${k?fmt0(k.rejected):'—'}</td><td class="num">${k?fmt0(k.ongoing):'—'}</td><td class="num">${m.kaizen?'৳'+fmt0(m.kaizen.cost_savings_bdt):'—'}</td></tr>`; }).join('');
-  html += section('Kaizen — All SBU', `<table><tr><th>SBU</th><th class="num">Cards</th><th class="num">Completed</th><th class="num">Rejected</th><th class="num">Ongoing / other</th><th class="num">Cost savings (all time)</th></tr>${rows}</table>`);
+  if (period === 'yesterday') {
+    rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
+      const present = q && q.tests > 0;
+      return `<tr><td>${esc(sb)}</td><td><span style="display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;color:#fff;background:${present?'#0b6e4f':'#b42318'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(q.tests):'—'}</td><td class="num">${present?fmt0(q.pass):'—'}</td><td class="num">${present?fmt0(q.fail):'—'}</td><td class="num">${present?fmt(q.pass_pct)+'%':'—'}</td></tr>`; }).join('');
+    html += section('QCP Audit — All SBU (Yesterday)', `<table><tr><th>SBU</th><th>Status</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th></tr>${rows}</table><p class="notes">Yesterday counts dated QCP rows only.</p>`);
+  } else {
+    rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
+      return `<tr><td>${esc(sb)}</td><td class="num">${q&&q.tests?fmt0(q.tests):'—'}</td><td class="num">${q&&q.tests?fmt0(q.pass):'—'}</td><td class="num">${q&&q.tests?fmt0(q.fail):'—'}</td><td class="num">${q&&q.tests?fmt(q.pass_pct)+'%':'—'}</td><td class="num">${q&&q.tests?fmt0(q.machines_total):'—'}</td></tr>`; }).join('');
+    html += section('QCP Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th><th class="num">Section/Machines</th></tr>${rows}</table><p class="notes">Select a single SBU to see section/machine and test parameter detail.</p><p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`);
+  }
+  if (period === 'yesterday') {
+    rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
+      const present = k && k.cards > 0;
+      return `<tr><td>${esc(sb)}</td><td><span style="display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;color:#fff;background:${present?'#0b6e4f':'#b42318'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(k.cards):'—'}</td><td class="num">${present?fmt0(k.completed):'—'}</td><td class="num">${present?fmt0(k.rejected):'—'}</td><td class="num">${present?fmt0(k.ongoing):'—'}</td></tr>`; }).join('');
+    html += section('Kaizen — All SBU (Yesterday)', `<table><tr><th>SBU</th><th>Status</th><th class="num">Cards</th><th class="num">Completed</th><th class="num">Rejected</th><th class="num">Ongoing / other</th></tr>${rows}</table>`);
+  } else {
+    rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
+      return `<tr><td>${esc(sb)}</td><td class="num">${k?fmt0(k.cards):'—'}</td><td class="num">${k?fmt0(k.completed):'—'}</td><td class="num">${k?fmt0(k.rejected):'—'}</td><td class="num">${k?fmt0(k.ongoing):'—'}</td><td class="num">${m.kaizen?'৳'+fmt0(m.kaizen.cost_savings_bdt):'—'}</td></tr>`; }).join('');
+    html += section('Kaizen — All SBU', `<table><tr><th>SBU</th><th class="num">Cards</th><th class="num">Completed</th><th class="num">Rejected</th><th class="num">Ongoing / other</th><th class="num">Cost savings (all time)</th></tr>${rows}</table>`);
+  }
   rows = D.sbus.map(sb => { const t=(D.modules[sb]||{}).standardization?.periods[period];
     return `<tr><td>${esc(sb)}</td><td class="num">${t&&t.topics?fmt0(t.topics):'—'}</td><td class="num">${t&&t.topics?fmt(t.avg_score):'—'}</td><td>${t&&t.last_training?t.last_training:'—'}</td></tr>`; }).join('');
   html += section('Standardization Index — All SBU', `<table><tr><th>SBU</th><th class="num">Topics entered</th><th class="num">Average score</th><th>Last training</th></tr>${rows}</table>`);
