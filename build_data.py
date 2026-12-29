@@ -245,6 +245,45 @@ def build_qcp():
                 'tests': len(sel), 'pass': pas, 'fail': fail,
                 'pass_pct': round(100 * pas / (pas + fail), 1) if pas + fail else None,
                 'dated': sum(1 for r in sel if pdate(r[1]))}
+            # Section / machine breakdown (audit place for QCP)
+            groups = {}
+            for r in sel:
+                sec = str(r[3]).strip() if len(r) > 3 else ''
+                mac = str(r[4]).strip() if len(r) > 4 else ''
+                key = (sec or '(no section)', mac or '(no machine)')
+                g = groups.setdefault(key, {'section': key[0], 'machine': key[1],
+                                            'tests': 0, 'pass': 0, 'fail': 0})
+                g['tests'] += 1
+                st = str(r[11]).strip().lower()
+                if st == 'pass':
+                    g['pass'] += 1
+                elif st == 'fail':
+                    g['fail'] += 1
+            machines = sorted(groups.values(), key=lambda g: (-g['tests'], -g['fail']))
+            for g in machines:
+                g['pass_pct'] = (round(100 * g['pass'] / (g['pass'] + g['fail']), 1)
+                                 if g['pass'] + g['fail'] else None)
+            out[bu]['periods'][period]['machines'] = machines[:30]
+            out[bu]['periods'][period]['machines_total'] = len(machines)
+            # Top test parameters by fail count
+            tgroups = {}
+            for r in sel:
+                name = str(r[7]).strip() if len(r) > 7 else ''
+                g = tgroups.setdefault(name or '(no test name)',
+                                       {'test': name or '(no test name)',
+                                        'tests': 0, 'pass': 0, 'fail': 0})
+                g['tests'] += 1
+                st = str(r[11]).strip().lower()
+                if st == 'pass':
+                    g['pass'] += 1
+                elif st == 'fail':
+                    g['fail'] += 1
+            tests = sorted(tgroups.values(), key=lambda g: (-g['fail'], -g['tests']))
+            for g in tests:
+                g['pass_pct'] = (round(100 * g['pass'] / (g['pass'] + g['fail']), 1)
+                                 if g['pass'] + g['fail'] else None)
+            out[bu]['periods'][period]['test_params'] = tests[:30]
+            out[bu]['periods'][period]['test_params_total'] = len(tests)
     return out
 
 def build_5s():
@@ -262,6 +301,28 @@ def build_5s():
             out[bu]['periods'][period] = {
                 'audits': len(sel), 'avg_score': avg([pct(r[1]) for r in sel]),
                 'last_audit': max(dates).isoformat() if dates else None}
+            # Audit places: which places were audited
+            groups = {}
+            for r in sel:
+                place = str(r[4]).strip() if len(r) > 4 else ''
+                g = groups.setdefault(place or '(no audit place)',
+                                      {'place': place or '(no audit place)',
+                                       'audits': 0, 'scores': [], 'dates': []})
+                g['audits'] += 1
+                sc = pct(r[1])
+                if sc is not None:
+                    g['scores'].append(sc)
+                dt = pdate(r[2])
+                if dt:
+                    g['dates'].append(dt)
+            places = [{'place': g['place'], 'audits': g['audits'],
+                       'avg_score': avg(g['scores']),
+                       'last_audit': max(g['dates']).isoformat() if g['dates'] else None}
+                      for g in groups.values()]
+            places.sort(key=lambda g: (-g['audits'],
+                                       -(g['avg_score'] if g['avg_score'] is not None else -1)))
+            out[bu]['periods'][period]['places'] = places[:30]
+            out[bu]['periods'][period]['places_total'] = len(places)
     return out
 
 def build_std():

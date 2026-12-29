@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:18:03+06:00",
+ "generated_at": "2026-12-29T17:01:56+06:00",
  "yesterday": "2026-12-28",
  "mtd_range": [
   "2026-12-01",
@@ -109,21 +109,298 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 0,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "overall": {
       "tests": 996,
       "pass": 719,
       "fail": 218,
       "pass_pct": 76.7,
-      "dated": 0
+      "dated": 0,
+      "machines": [
+       {
+        "section": "Finished Goods",
+        "machine": "Drying Oven/BINDER",
+        "tests": 310,
+        "pass": 237,
+        "fail": 50,
+        "pass_pct": 82.6
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Muffle Furnace/Nabertherm",
+        "tests": 295,
+        "pass": 196,
+        "fail": 80,
+        "pass_pct": 71.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Kjeltec 8100/Kjeltec 8100",
+        "tests": 287,
+        "pass": 252,
+        "fail": 20,
+        "pass_pct": 92.6
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Muffle Furnace/Nabertherm",
+        "tests": 29,
+        "pass": 12,
+        "fail": 17,
+        "pass_pct": 41.4
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Moisture Analyzer/MOC63U",
+        "tests": 19,
+        "pass": 2,
+        "fail": 17,
+        "pass_pct": 10.5
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Kjeltec 8100/Kjeltec 8100",
+        "tests": 17,
+        "pass": 4,
+        "fail": 13,
+        "pass_pct": 23.5
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Analytical Balance/KERN-ADB 200-4",
+        "tests": 9,
+        "pass": 3,
+        "fail": 6,
+        "pass_pct": 33.3
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Moisture Analyzer/MOC63U",
+        "tests": 8,
+        "pass": 5,
+        "fail": 2,
+        "pass_pct": 71.4
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Soxtec/ST 243",
+        "tests": 7,
+        "pass": 1,
+        "fail": 6,
+        "pass_pct": 14.3
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Drying Oven/BINDER",
+        "tests": 5,
+        "pass": 2,
+        "fail": 3,
+        "pass_pct": 40.0
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Grain Moisture Meter",
+        "tests": 3,
+        "pass": 1,
+        "fail": 2,
+        "pass_pct": 33.3
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Kjeltec 8100/",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Raw Material",
+        "machine": "N/A",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "QCM",
+        "machine": "Moisture Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Raw Material",
+        "machine": "Spectrophotometer/UV-1900i",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "(no machine)",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Soxtec/ST 243",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Spectrophotometer/UV-1900i",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 18,
+      "test_params": [
+       {
+        "test": "Total Ash",
+        "tests": 295,
+        "pass": 196,
+        "fail": 83,
+        "pass_pct": 70.3
+       },
+       {
+        "test": "Moisture",
+        "tests": 323,
+        "pass": 247,
+        "fail": 49,
+        "pass_pct": 83.4
+       },
+       {
+        "test": "Crude Protein",
+        "tests": 287,
+        "pass": 251,
+        "fail": 20,
+        "pass_pct": 92.6
+       },
+       {
+        "test": "Moisture (Wet) (%)",
+        "tests": 24,
+        "pass": 4,
+        "fail": 20,
+        "pass_pct": 16.7
+       },
+       {
+        "test": "Total Ash (%)",
+        "tests": 28,
+        "pass": 11,
+        "fail": 17,
+        "pass_pct": 39.3
+       },
+       {
+        "test": "Crude Protein (%)",
+        "tests": 18,
+        "pass": 4,
+        "fail": 14,
+        "pass_pct": 22.2
+       },
+       {
+        "test": "Crude Fat (%)",
+        "tests": 5,
+        "pass": 1,
+        "fail": 4,
+        "pass_pct": 20.0
+       },
+       {
+        "test": "Damage & Fungus",
+        "tests": 3,
+        "pass": 0,
+        "fail": 3,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "C.Fat (%)",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Moisture (%)",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "FFA (%)",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Calcium (%)",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Rice - Moisture",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Phosphorus (%)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Wet Gluten (%)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Dust+FM (%)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Broken (%)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 17
      }
     }
    },
@@ -132,17 +409,156 @@
      "yesterday": {
       "audits": 0,
       "avg_score": null,
-      "last_audit": null
+      "last_audit": null,
+      "places": [],
+      "places_total": 0
      },
      "mtd": {
       "audits": 0,
       "avg_score": null,
-      "last_audit": null
+      "last_audit": null,
+      "places": [],
+      "places_total": 0
      },
      "overall": {
       "audits": 804,
       "avg_score": 57.2,
-      "last_audit": "2026-10-28"
+      "last_audit": "2026-10-28",
+      "places": [
+       {
+        "place": "Warehouse (RM & FG)",
+        "audits": 78,
+        "avg_score": 59.9,
+        "last_audit": "2026-10-25"
+       },
+       {
+        "place": "1st Floor",
+        "audits": 66,
+        "avg_score": 59.2,
+        "last_audit": "2025-11-27"
+       },
+       {
+        "place": "2nd Floor",
+        "audits": 63,
+        "avg_score": 54.1,
+        "last_audit": "2025-11-27"
+       },
+       {
+        "place": "Ground Floor",
+        "audits": 59,
+        "avg_score": 62.5,
+        "last_audit": "2025-11-30"
+       },
+       {
+        "place": "5th Floor",
+        "audits": 54,
+        "avg_score": 62.6,
+        "last_audit": "2025-11-30"
+       },
+       {
+        "place": "RM warehouse",
+        "audits": 54,
+        "avg_score": 57.4,
+        "last_audit": "2025-11-29"
+       },
+       {
+        "place": "3rd Floor",
+        "audits": 53,
+        "avg_score": 59.0,
+        "last_audit": "2025-11-27"
+       },
+       {
+        "place": "Process Tower (Packing)",
+        "audits": 52,
+        "avg_score": 52.0,
+        "last_audit": "2026-10-26"
+       },
+       {
+        "place": "6th Floor",
+        "audits": 48,
+        "avg_score": 62.5,
+        "last_audit": "2025-11-30"
+       },
+       {
+        "place": "FG warehouse",
+        "audits": 46,
+        "avg_score": 62.4,
+        "last_audit": "2025-11-25"
+       },
+       {
+        "place": "4th Floor",
+        "audits": 44,
+        "avg_score": 59.5,
+        "last_audit": "2025-11-27"
+       },
+       {
+        "place": "Electrical Workshop",
+        "audits": 39,
+        "avg_score": 56.6,
+        "last_audit": "2026-10-26"
+       },
+       {
+        "place": "Process Tower (3 & 4)",
+        "audits": 39,
+        "avg_score": 50.7,
+        "last_audit": "2026-09-19"
+       },
+       {
+        "place": "Process Tower (1 & 2)",
+        "audits": 37,
+        "avg_score": 46.6,
+        "last_audit": "2026-10-06"
+       },
+       {
+        "place": "Mechanical Workshop",
+        "audits": 27,
+        "avg_score": 42.9,
+        "last_audit": "2026-10-28"
+       },
+       {
+        "place": "Process Tower (5 & 6)",
+        "audits": 25,
+        "avg_score": 55.8,
+        "last_audit": "2026-08-18"
+       },
+       {
+        "place": "Mechanical Store",
+        "audits": 15,
+        "avg_score": 49.4,
+        "last_audit": "2026-10-07"
+       },
+       {
+        "place": "1st Floor, 2nd Floor",
+        "audits": 1,
+        "avg_score": 65.3,
+        "last_audit": "2025-05-27"
+       },
+       {
+        "place": "RM warehouse, FG warehouse",
+        "audits": 1,
+        "avg_score": 62.5,
+        "last_audit": "2025-05-25"
+       },
+       {
+        "place": "5th Floor, 6th Floor",
+        "audits": 1,
+        "avg_score": 58.3,
+        "last_audit": "2025-05-24"
+       },
+       {
+        "place": "3rd Floor, 4th Floor",
+        "audits": 1,
+        "avg_score": 55.6,
+        "last_audit": "2025-05-24"
+       },
+       {
+        "place": "Ground Floor, FG warehouse",
+        "audits": 1,
+        "avg_score": 50.0,
+        "last_audit": "2025-04-30"
+       }
+      ],
+      "places_total": 22
      }
     }
    },
@@ -343,21 +759,289 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 25,
       "pass": 4,
       "fail": 0,
       "pass_pct": 100.0,
-      "dated": 25
+      "dated": 25,
+      "machines": [
+       {
+        "section": "QCM",
+        "machine": "VRM-1",
+        "tests": 12,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "QCM",
+        "machine": "VRM-2",
+        "tests": 11,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "section": "QCM",
+        "machine": "Packer",
+        "tests": 2,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       }
+      ],
+      "machines_total": 3,
+      "test_params": [
+       {
+        "test": "Fineness ( cm2/gm )",
+        "tests": 10,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Residue %",
+        "tests": 5,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "Initial Setting time (Minute)",
+        "tests": 4,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Final setting time (Minute)",
+        "tests": 3,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Consistency %",
+        "tests": 3,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       }
+      ],
+      "test_params_total": 5
      },
      "overall": {
       "tests": 1044,
       "pass": 720,
       "fail": 238,
       "pass_pct": 75.2,
-      "dated": 25
+      "dated": 25,
+      "machines": [
+       {
+        "section": "QCM",
+        "machine": "VRM-1",
+        "tests": 464,
+        "pass": 288,
+        "fail": 131,
+        "pass_pct": 68.7
+       },
+       {
+        "section": "QCM",
+        "machine": "VRM-2",
+        "tests": 457,
+        "pass": 343,
+        "fail": 83,
+        "pass_pct": 80.5
+       },
+       {
+        "section": "QCM",
+        "machine": "Weigh Feeder",
+        "tests": 85,
+        "pass": 59,
+        "fail": 18,
+        "pass_pct": 76.6
+       },
+       {
+        "section": "QCM",
+        "machine": "Packer",
+        "tests": 38,
+        "pass": 30,
+        "fail": 6,
+        "pass_pct": 83.3
+       }
+      ],
+      "machines_total": 4,
+      "test_params": [
+       {
+        "test": "Fineness ( cm2/gm )",
+        "tests": 349,
+        "pass": 216,
+        "fail": 105,
+        "pass_pct": 67.3
+       },
+       {
+        "test": "Residue %",
+        "tests": 252,
+        "pass": 156,
+        "fail": 76,
+        "pass_pct": 67.2
+       },
+       {
+        "test": "Moisture (%)",
+        "tests": 66,
+        "pass": 40,
+        "fail": 18,
+        "pass_pct": 69.0
+       },
+       {
+        "test": "Consistency %",
+        "tests": 106,
+        "pass": 83,
+        "fail": 10,
+        "pass_pct": 89.2
+       },
+       {
+        "test": "Chemical Test (SO3)",
+        "tests": 18,
+        "pass": 7,
+        "fail": 7,
+        "pass_pct": 50.0
+       },
+       {
+        "test": "Chemical Test ( CaO)",
+        "tests": 37,
+        "pass": 34,
+        "fail": 3,
+        "pass_pct": 91.9
+       },
+       {
+        "test": "Chemical Test (Alkalies)",
+        "tests": 20,
+        "pass": 16,
+        "fail": 3,
+        "pass_pct": 84.2
+       },
+       {
+        "test": "Initial Setting time (Minute)",
+        "tests": 60,
+        "pass": 56,
+        "fail": 2,
+        "pass_pct": 96.6
+       },
+       {
+        "test": "Moisture ( % )",
+        "tests": 20,
+        "pass": 18,
+        "fail": 2,
+        "pass_pct": 90.0
+       },
+       {
+        "test": "Chemical Test ( MgO)",
+        "tests": 16,
+        "pass": 13,
+        "fail": 2,
+        "pass_pct": 86.7
+       },
+       {
+        "test": "Chemical Test (LOI)",
+        "tests": 15,
+        "pass": 11,
+        "fail": 2,
+        "pass_pct": 84.6
+       },
+       {
+        "test": "Chemical Test (SiO2)",
+        "tests": 10,
+        "pass": 6,
+        "fail": 2,
+        "pass_pct": 75.0
+       },
+       {
+        "test": "Final setting time (Minute)",
+        "tests": 33,
+        "pass": 30,
+        "fail": 1,
+        "pass_pct": 96.8
+       },
+       {
+        "test": "Chemical Test (Fe2O3)",
+        "tests": 16,
+        "pass": 14,
+        "fail": 1,
+        "pass_pct": 93.3
+       },
+       {
+        "test": "Chemical Test (Al2O3)",
+        "tests": 9,
+        "pass": 7,
+        "fail": 1,
+        "pass_pct": 87.5
+       },
+       {
+        "test": "Chemical Test (C3A)",
+        "tests": 2,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Chemical Test (C3S)",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Chemical Test (C2S)",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Moisture",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Chemical Test (Cl)",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Chemical Test ( CaO %)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Chemical Test (C4AF)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Particle Size Distribution (<1.0 mm) (%)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 23
      }
     }
    },
@@ -366,17 +1050,199 @@
      "yesterday": {
       "audits": 0,
       "avg_score": null,
-      "last_audit": null
+      "last_audit": null,
+      "places": [],
+      "places_total": 0
      },
      "mtd": {
       "audits": 43,
       "avg_score": 78.3,
-      "last_audit": "2026-12-27"
+      "last_audit": "2026-12-27",
+      "places": [
+       {
+        "place": "Packer 3 - Ground Floor (Storage Floor)",
+        "audits": 7,
+        "avg_score": 73.2,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "VRM-2 Cell-2 (2nd Floor & 3rd Floor)",
+        "audits": 4,
+        "avg_score": 80.5,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "VRM 2( Ground floor)",
+        "audits": 4,
+        "avg_score": 80.5,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "VRM-2 Cell-3 (Hopper Building)",
+        "audits": 4,
+        "avg_score": 80.5,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "VRM 1(Cell 1)",
+        "audits": 4,
+        "avg_score": 78.9,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "VRM 1 (Cell 2)",
+        "audits": 4,
+        "avg_score": 78.9,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "Packer 3 - Production Floor",
+        "audits": 4,
+        "avg_score": 78.1,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "VRM 1 (Ground floor)",
+        "audits": 4,
+        "avg_score": 75.0,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "Packer 1 & 2 Production Floor",
+        "audits": 3,
+        "avg_score": 84.4,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Packer 4&5 Production Floor",
+        "audits": 3,
+        "avg_score": 77.1,
+        "last_audit": "2026-12-21"
+       },
+       {
+        "place": "Packer Bag Storage floor",
+        "audits": 2,
+        "avg_score": 79.7,
+        "last_audit": "2026-12-21"
+       }
+      ],
+      "places_total": 11
      },
      "overall": {
       "audits": 931,
       "avg_score": 70.4,
-      "last_audit": "2026-12-29"
+      "last_audit": "2026-12-29",
+      "places": [
+       {
+        "place": "Packer 4&5 Production Floor",
+        "audits": 127,
+        "avg_score": 76.1,
+        "last_audit": "2026-12-21"
+       },
+       {
+        "place": "Packer 3 - Ground Floor (Storage Floor)",
+        "audits": 112,
+        "avg_score": 67.5,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Packer 1 & 2 Production Floor",
+        "audits": 104,
+        "avg_score": 72.0,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "VRM-2 Cell-2 (2nd Floor & 3rd Floor)",
+        "audits": 73,
+        "avg_score": 69.5,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "Packer Bag Storage floor",
+        "audits": 65,
+        "avg_score": 73.6,
+        "last_audit": "2026-12-21"
+       },
+       {
+        "place": "VRM-2 Cell-3 (Hopper Building)",
+        "audits": 60,
+        "avg_score": 69.9,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "Packer 3 - 1st Floor (Production Floor)",
+        "audits": 56,
+        "avg_score": 67.7,
+        "last_audit": "2025-11-27"
+       },
+       {
+        "place": "VRM-1 Cell-1(Ground Floor)",
+        "audits": 47,
+        "avg_score": 65.7,
+        "last_audit": "2025-11-30"
+       },
+       {
+        "place": "VRM 1 (Ground floor)",
+        "audits": 43,
+        "avg_score": 72.7,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "VRM 2( Ground floor)",
+        "audits": 40,
+        "avg_score": 67.5,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "VRM-1 Cell-3",
+        "audits": 38,
+        "avg_score": 64.9,
+        "last_audit": "2025-11-23"
+       },
+       {
+        "place": "VRM-1 Cell-2",
+        "audits": 37,
+        "avg_score": 64.3,
+        "last_audit": "2025-11-30"
+       },
+       {
+        "place": "VRM-2 Cell-1 (Ground Floor)",
+        "audits": 32,
+        "avg_score": 68.6,
+        "last_audit": "2025-11-25"
+       },
+       {
+        "place": "Packer 3 - Production Floor",
+        "audits": 32,
+        "avg_score": 67.8,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "VRM 1 (Cell 2)",
+        "audits": 30,
+        "avg_score": 77.2,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "VRM 1(Cell 1)",
+        "audits": 30,
+        "avg_score": 75.5,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "VRM-1 Cell-2 (1st Floor)",
+        "audits": 3,
+        "avg_score": 60.3,
+        "last_audit": "2024-11-07"
+       },
+       {
+        "place": "VRM-1 Cell-3 (2nd Floor)",
+        "audits": 2,
+        "avg_score": 57.4,
+        "last_audit": "2024-11-07"
+       }
+      ],
+      "places_total": 18
      }
     }
    },
@@ -492,21 +1358,409 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 53,
       "pass": 53,
       "fail": 0,
       "pass_pct": 100.0,
-      "dated": 53
+      "dated": 53,
+      "machines": [
+       {
+        "section": "Finished Goods",
+        "machine": "Visually",
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Glutomatic GM-2000,Glutork(DG)-2020,",
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Moisture Analyzer-radwag / MOC63u",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Moisture Analyzer-radwag / MOC63u",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Falling Number-1000.",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Colorimeter",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Visually",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Sedimentation-Zelany 120 machine",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Glutomatic GM-2000,Glutork(DG)-2020,",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 9,
+      "test_params": [
+       {
+        "test": "F.G-Moisture",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Moisture",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Wet Gluten",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-Appearance",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-Live Insects",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Gluten Index",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Falling No",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Color(L) value",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Sand",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-S. Value",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 10
      },
      "overall": {
       "tests": 1164,
       "pass": 1134,
       "fail": 30,
       "pass_pct": 97.4,
-      "dated": 1158
+      "dated": 1158,
+      "machines": [
+       {
+        "section": "Finished Goods",
+        "machine": "Glutomatic GM-2000,Glutork(DG)-2020,",
+        "tests": 493,
+        "pass": 467,
+        "fail": 26,
+        "pass_pct": 94.7
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Moisture Analyzer-radwag / MOC63u",
+        "tests": 394,
+        "pass": 392,
+        "fail": 2,
+        "pass_pct": 99.5
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Falling Number-1000.",
+        "tests": 211,
+        "pass": 210,
+        "fail": 1,
+        "pass_pct": 99.5
+       },
+       {
+        "section": "In Process",
+        "machine": "Glutomatic GM-2000,Glutork(DG)-2020,",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Visually",
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Moisture Analyzer-radwag / MOC63u",
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Falling Number-1000.",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Sedimentation-Zelany 120 machine",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Colorimeter",
+        "tests": 4,
+        "pass": 3,
+        "fail": 1,
+        "pass_pct": 75.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Colorimeter",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "In Process",
+        "machine": "Visually",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Sedimentation-Zelany 120 machine",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Finished Goods",
+        "machine": "Glutomatic GM-2000,Glutork(DG)-2020",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 13,
+      "test_params": [
+       {
+        "test": "F.G-Wet Gluten",
+        "tests": 326,
+        "pass": 306,
+        "fail": 20,
+        "pass_pct": 93.9
+       },
+       {
+        "test": "F.G-Dry Gluten",
+        "tests": 139,
+        "pass": 136,
+        "fail": 3,
+        "pass_pct": 97.8
+       },
+       {
+        "test": "F.G-Gluten Index",
+        "tests": 35,
+        "pass": 32,
+        "fail": 3,
+        "pass_pct": 91.4
+       },
+       {
+        "test": "F.G-Moisture",
+        "tests": 377,
+        "pass": 375,
+        "fail": 2,
+        "pass_pct": 99.5
+       },
+       {
+        "test": "F.G-Falling No",
+        "tests": 211,
+        "pass": 210,
+        "fail": 1,
+        "pass_pct": 99.5
+       },
+       {
+        "test": "Milling-Dry Gluten",
+        "tests": 2,
+        "pass": 1,
+        "fail": 1,
+        "pass_pct": 50.0
+       },
+       {
+        "test": "Milling-Moisture",
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Wet Gluten",
+        "tests": 12,
+        "pass": 12,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Gluten Index",
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Falling No",
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-Live Insects",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-Appearance",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-S. Value",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Color(L) value",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Sand",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-Color(L) value",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-S. Value",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "F.G-Sand",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 18
      }
     }
    },
@@ -523,21 +1777,191 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 0,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "overall": {
       "tests": 259,
       "pass": 259,
       "fail": 0,
       "pass_pct": 100.0,
-      "dated": 0
+      "dated": 0,
+      "machines": [
+       {
+        "section": "Processing line",
+        "machine": "Grain Moisture Tester",
+        "tests": 137,
+        "pass": 137,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Packeging",
+        "machine": "Electronic Balance",
+        "tests": 58,
+        "pass": 58,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Packeging",
+        "machine": "Butyro Refractometer",
+        "tests": 23,
+        "pass": 23,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Processing line",
+        "machine": "Sterilizer (Oven)",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Packeging",
+        "machine": "Sterilizer (Oven)",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Processing line",
+        "machine": "Electronic Balance",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Processing line",
+        "machine": "Butyro Refractometer",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Processing line",
+        "machine": "Digital Thermostatic Water Bath",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Packeging",
+        "machine": "Grain Moisture Tester",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 9,
+      "test_params": [
+       {
+        "test": "Seed Moisture (After adding water)",
+        "tests": 69,
+        "pass": 69,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Seed Moisture (Before adding water)",
+        "tests": 66,
+        "pass": 66,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Refractive Index at 40 C",
+        "tests": 35,
+        "pass": 35,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Moisture Content",
+        "tests": 28,
+        "pass": 28,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Relative Density at 20/20 C",
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Acid Value as KOH mg/g",
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Per Oxide Value Meq, O2/kg",
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Initial Oil Moisture",
+        "tests": 11,
+        "pass": 11,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "AllylisoThiocyanate % m/m",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Temp of Expeller M/C-1",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Moisture Test",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Iodine Value (Wijs)",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 12
      }
     }
    },
@@ -627,21 +2051,247 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 8,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 8
+      "dated": 8,
+      "machines": [
+       {
+        "section": "Melting",
+        "machine": "Spectrometer",
+        "tests": 8,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       }
+      ],
+      "machines_total": 1,
+      "test_params": [
+       {
+        "test": "SMS - C % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - Si % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - Mn % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - P % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - S % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - Cr % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - Ni % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "SMS - Cu % ANALYSIS",
+        "tests": 1,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       }
+      ],
+      "test_params_total": 8
      },
      "overall": {
       "tests": 1930,
       "pass": 1903,
       "fail": 19,
       "pass_pct": 99.0,
-      "dated": 8
+      "dated": 8,
+      "machines": [
+       {
+        "section": "Rolling",
+        "machine": "UTM",
+        "tests": 997,
+        "pass": 991,
+        "fail": 6,
+        "pass_pct": 99.4
+       },
+       {
+        "section": "Melting",
+        "machine": "Spectrometer",
+        "tests": 908,
+        "pass": 888,
+        "fail": 12,
+        "pass_pct": 98.7
+       },
+       {
+        "section": "Rolling",
+        "machine": "Rolling",
+        "tests": 9,
+        "pass": 8,
+        "fail": 1,
+        "pass_pct": 88.9
+       },
+       {
+        "section": "Melting",
+        "machine": "UTM",
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Melting",
+        "machine": "Rolling",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Rolling",
+        "machine": "Spectrometer",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 6,
+      "test_params": [
+       {
+        "test": "SMS - Mn % ANALYSIS",
+        "tests": 116,
+        "pass": 108,
+        "fail": 7,
+        "pass_pct": 93.9
+       },
+       {
+        "test": "ROLLING - Yield Strength",
+        "tests": 255,
+        "pass": 252,
+        "fail": 3,
+        "pass_pct": 98.8
+       },
+       {
+        "test": "ROLLING - Tensile Strength",
+        "tests": 254,
+        "pass": 251,
+        "fail": 3,
+        "pass_pct": 98.8
+       },
+       {
+        "test": "SMS - Si % ANALYSIS",
+        "tests": 120,
+        "pass": 116,
+        "fail": 3,
+        "pass_pct": 97.5
+       },
+       {
+        "test": "ROLLING - TY/YS Ratio",
+        "tests": 254,
+        "pass": 253,
+        "fail": 1,
+        "pass_pct": 99.6
+       },
+       {
+        "test": "SMS - C % ANALYSIS",
+        "tests": 122,
+        "pass": 120,
+        "fail": 1,
+        "pass_pct": 99.2
+       },
+       {
+        "test": "SMS - P % ANALYSIS",
+        "tests": 115,
+        "pass": 113,
+        "fail": 1,
+        "pass_pct": 99.1
+       },
+       {
+        "test": "ROLLING - Elongation (EMF) %",
+        "tests": 251,
+        "pass": 251,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "SMS - S % ANALYSIS",
+        "tests": 113,
+        "pass": 112,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "SMS - Cr % ANALYSIS",
+        "tests": 111,
+        "pass": 110,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "SMS - Cu % ANALYSIS",
+        "tests": 109,
+        "pass": 108,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "SMS - Ni % ANALYSIS",
+        "tests": 108,
+        "pass": 107,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "SMS - Mn % ANALYSIS0.835",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "SMS - Mn % ANALYSIS0.883",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 14
      }
     }
    },
@@ -650,17 +2300,109 @@
      "yesterday": {
       "audits": 0,
       "avg_score": null,
-      "last_audit": null
+      "last_audit": null,
+      "places": [],
+      "places_total": 0
      },
      "mtd": {
       "audits": 20,
       "avg_score": 67.3,
-      "last_audit": "2026-12-27"
+      "last_audit": "2026-12-27",
+      "places": [
+       {
+        "place": "Melting Cell-1",
+        "audits": 5,
+        "avg_score": 74.3,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "SMS Maintenance Cell-2",
+        "audits": 5,
+        "avg_score": 72.9,
+        "last_audit": "2026-12-19"
+       },
+       {
+        "place": "CCM Cell-2",
+        "audits": 5,
+        "avg_score": 68.6,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Rolling Maintenance Cell-1",
+        "audits": 2,
+        "avg_score": 58.9,
+        "last_audit": "2026-12-17"
+       },
+       {
+        "place": "Bending Cell-1",
+        "audits": 2,
+        "avg_score": 50.0,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "Bending Cell-2",
+        "audits": 1,
+        "avg_score": 50.0,
+        "last_audit": "2026-12-08"
+       }
+      ],
+      "places_total": 6
      },
      "overall": {
       "audits": 891,
       "avg_score": 67.9,
-      "last_audit": "2026-12-29"
+      "last_audit": "2026-12-29",
+      "places": [
+       {
+        "place": "Melting Cell-1",
+        "audits": 158,
+        "avg_score": 72.8,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "CCM Cell-2",
+        "audits": 145,
+        "avg_score": 68.9,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "SMS Maintenance Cell-2",
+        "audits": 130,
+        "avg_score": 70.7,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "Rolling Maintenance Cell-1",
+        "audits": 112,
+        "avg_score": 69.1,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "Rolling Cell-1",
+        "audits": 101,
+        "avg_score": 65.7,
+        "last_audit": "2026-09-17"
+       },
+       {
+        "place": "Rolling Cell-2",
+        "audits": 99,
+        "avg_score": 66.2,
+        "last_audit": "2026-09-17"
+       },
+       {
+        "place": "Bending Cell-2",
+        "audits": 75,
+        "avg_score": 61.7,
+        "last_audit": "2026-12-08"
+       },
+       {
+        "place": "Bending Cell-1",
+        "audits": 71,
+        "avg_score": 60.6,
+        "last_audit": "2026-12-22"
+       }
+      ],
+      "places_total": 8
      }
     }
    },
@@ -1359,21 +3101,370 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 12,
       "pass": 5,
       "fail": 1,
       "pass_pct": 83.3,
-      "dated": 12
+      "dated": 12,
+      "machines": [
+       {
+        "section": "Tape Line-2",
+        "machine": "StarEX 1600s",
+        "tests": 8,
+        "pass": 5,
+        "fail": 1,
+        "pass_pct": 83.3
+       },
+       {
+        "section": "Tape Line-1",
+        "machine": "StarEX 1400s",
+        "tests": 4,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       }
+      ],
+      "machines_total": 2,
+      "test_params": [
+       {
+        "test": "Tape Tensile Test (gpd)",
+        "tests": 6,
+        "pass": 3,
+        "fail": 1,
+        "pass_pct": 75.0
+       },
+       {
+        "test": "Tape Denier Check",
+        "tests": 6,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 2
      },
      "overall": {
       "tests": 1964,
       "pass": 1706,
       "fail": 190,
       "pass_pct": 90.0,
-      "dated": 12
+      "dated": 12,
+      "machines": [
+       {
+        "section": "Tape Line-2",
+        "machine": "StarEX 1600s",
+        "tests": 879,
+        "pass": 773,
+        "fail": 85,
+        "pass_pct": 90.1
+       },
+       {
+        "section": "Tape Line-1",
+        "machine": "StarEX 1400s",
+        "tests": 648,
+        "pass": 552,
+        "fail": 62,
+        "pass_pct": 89.9
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-4",
+        "tests": 20,
+        "pass": 19,
+        "fail": 1,
+        "pass_pct": 95.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-2",
+        "tests": 20,
+        "pass": 18,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-1",
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-7",
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-23",
+        "tests": 15,
+        "pass": 10,
+        "fail": 5,
+        "pass_pct": 66.7
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-8",
+        "tests": 15,
+        "pass": 14,
+        "fail": 1,
+        "pass_pct": 93.3
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-3",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-5",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-6",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-9",
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-11",
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-10",
+        "tests": 12,
+        "pass": 10,
+        "fail": 1,
+        "pass_pct": 90.9
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-28",
+        "tests": 11,
+        "pass": 7,
+        "fail": 4,
+        "pass_pct": 63.6
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-30",
+        "tests": 11,
+        "pass": 10,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-26",
+        "tests": 10,
+        "pass": 7,
+        "fail": 3,
+        "pass_pct": 70.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-21",
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-14",
+        "tests": 9,
+        "pass": 9,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-24",
+        "tests": 8,
+        "pass": 4,
+        "fail": 3,
+        "pass_pct": 57.1
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-15",
+        "tests": 8,
+        "pass": 6,
+        "fail": 2,
+        "pass_pct": 75.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-12",
+        "tests": 8,
+        "pass": 7,
+        "fail": 1,
+        "pass_pct": 87.5
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-14",
+        "tests": 8,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-20",
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-17",
+        "tests": 7,
+        "pass": 1,
+        "fail": 6,
+        "pass_pct": 14.3
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-16",
+        "tests": 7,
+        "pass": 6,
+        "fail": 1,
+        "pass_pct": 85.7
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-31",
+        "tests": 7,
+        "pass": 6,
+        "fail": 1,
+        "pass_pct": 85.7
+       },
+       {
+        "section": "Loom-1",
+        "machine": "Loom M/C-13",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-15",
+        "tests": 6,
+        "pass": 4,
+        "fail": 2,
+        "pass_pct": 66.7
+       },
+       {
+        "section": "Loom-2",
+        "machine": "Loom M/C-18",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 79,
+      "test_params": [
+       {
+        "test": "Tape Denier Check",
+        "tests": 988,
+        "pass": 822,
+        "fail": 121,
+        "pass_pct": 87.2
+       },
+       {
+        "test": "Tape Tensile Test (gpd)",
+        "tests": 406,
+        "pass": 378,
+        "fail": 18,
+        "pass_pct": 95.5
+       },
+       {
+        "test": "Warp Strength (kgf)",
+        "tests": 95,
+        "pass": 72,
+        "fail": 18,
+        "pass_pct": 80.0
+       },
+       {
+        "test": "Weft Strength (kgf)",
+        "tests": 78,
+        "pass": 57,
+        "fail": 16,
+        "pass_pct": 78.1
+       },
+       {
+        "test": "Tape Width (mm)",
+        "tests": 137,
+        "pass": 128,
+        "fail": 9,
+        "pass_pct": 93.4
+       },
+       {
+        "test": "Fabric width (mm)",
+        "tests": 257,
+        "pass": 248,
+        "fail": 6,
+        "pass_pct": 97.6
+       },
+       {
+        "test": "Uncoated Fabric GSM Test",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Tape Denier Check76",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Coated Fabric GSM Test",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 9
      }
     }
    },
@@ -1382,17 +3473,158 @@
      "yesterday": {
       "audits": 2,
       "avg_score": 62.5,
-      "last_audit": "2026-12-28"
+      "last_audit": "2026-12-28",
+      "places": [
+       {
+        "place": "Store (Unit 1, Floor 2)",
+        "audits": 1,
+        "avg_score": 75.0,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Production Floor (Unit 1, Floor 1)",
+        "audits": 1,
+        "avg_score": 50.0,
+        "last_audit": "2026-12-28"
+       }
+      ],
+      "places_total": 2
      },
      "mtd": {
       "audits": 61,
       "avg_score": 71.2,
-      "last_audit": "2026-12-28"
+      "last_audit": "2026-12-28",
+      "places": [
+       {
+        "place": "Production Floor (Unit 1, Floor 2)",
+        "audits": 11,
+        "avg_score": 73.1,
+        "last_audit": "2026-12-16"
+       },
+       {
+        "place": "Warehouse (Unit 2, Ground Floor)",
+        "audits": 9,
+        "avg_score": 74.2,
+        "last_audit": "2026-12-23"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 2)",
+        "audits": 9,
+        "avg_score": 71.0,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 3)",
+        "audits": 8,
+        "avg_score": 69.6,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 4)",
+        "audits": 7,
+        "avg_score": 73.5,
+        "last_audit": "2026-12-22"
+       },
+       {
+        "place": "Maintenance Workshops (Unit 1)",
+        "audits": 5,
+        "avg_score": 67.9,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Production Floor (Unit 1, Floor 1)",
+        "audits": 5,
+        "avg_score": 65.0,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Store (Unit 1, Floor 2)",
+        "audits": 4,
+        "avg_score": 75.0,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Maintenance Room (Unit 2)",
+        "audits": 2,
+        "avg_score": 75.0,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 1)",
+        "audits": 1,
+        "avg_score": 46.4,
+        "last_audit": "2026-12-09"
+       }
+      ],
+      "places_total": 10
      },
      "overall": {
       "audits": 607,
       "avg_score": 68.0,
-      "last_audit": "2026-12-29"
+      "last_audit": "2026-12-29",
+      "places": [
+       {
+        "place": "Production Floor (Unit 1, Floor 2)",
+        "audits": 135,
+        "avg_score": 67.6,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 2)",
+        "audits": 94,
+        "avg_score": 68.8,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "Warehouse (Unit 2, Ground Floor)",
+        "audits": 80,
+        "avg_score": 68.8,
+        "last_audit": "2026-12-23"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 3)",
+        "audits": 63,
+        "avg_score": 67.8,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Production Floor (Unit 1, Floor 1)",
+        "audits": 62,
+        "avg_score": 71.6,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 4)",
+        "audits": 60,
+        "avg_score": 62.9,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "Maintenance Workshops (Unit 1)",
+        "audits": 56,
+        "avg_score": 67.9,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Maintenance Room (Unit 2)",
+        "audits": 31,
+        "avg_score": 67.9,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Store (Unit 1, Floor 2)",
+        "audits": 22,
+        "avg_score": 73.2,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Production Floor (Unit 2, Floor 1)",
+        "audits": 4,
+        "avg_score": 43.8,
+        "last_audit": "2026-12-09"
+       }
+      ],
+      "places_total": 10
      }
     }
    },
@@ -1671,21 +3903,71 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 0,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "overall": {
       "tests": 110,
       "pass": 88,
       "fail": 22,
       "pass_pct": 80.0,
-      "dated": 0
+      "dated": 0,
+      "machines": [
+       {
+        "section": "RMC",
+        "machine": "Batching Plant",
+        "tests": 110,
+        "pass": 88,
+        "fail": 22,
+        "pass_pct": 80.0
+       }
+      ],
+      "machines_total": 1,
+      "test_params": [
+       {
+        "test": "Moisture %(C.A)",
+        "tests": 37,
+        "pass": 15,
+        "fail": 22,
+        "pass_pct": 40.5
+       },
+       {
+        "test": "Moisture %(F.A)",
+        "tests": 37,
+        "pass": 37,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Slump Test",
+        "tests": 35,
+        "pass": 35,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Fineness Modulus",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 4
      }
     }
    },
@@ -1824,21 +4106,251 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 0,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "overall": {
       "tests": 146,
       "pass": 92,
       "fail": 28,
       "pass_pct": 76.7,
-      "dated": 0
+      "dated": 0,
+      "machines": [
+       {
+        "section": "Sorting",
+        "machine": "Moisture Meter",
+        "tests": 43,
+        "pass": 26,
+        "fail": 2,
+        "pass_pct": 92.9
+       },
+       {
+        "section": "Sorting",
+        "machine": "Balanced Meter",
+        "tests": 23,
+        "pass": 23,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Analyzer (Manual)",
+        "tests": 22,
+        "pass": 15,
+        "fail": 7,
+        "pass_pct": 68.2
+       },
+       {
+        "section": "Sorting",
+        "machine": "Broken in HEAD RICE TEST",
+        "tests": 15,
+        "pass": 7,
+        "fail": 8,
+        "pass_pct": 46.7
+       },
+       {
+        "section": "Sorting",
+        "machine": "Rice Whiteness Tester",
+        "tests": 14,
+        "pass": 3,
+        "fail": 1,
+        "pass_pct": 75.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Whiteness Machine",
+        "tests": 11,
+        "pass": 8,
+        "fail": 3,
+        "pass_pct": 72.7
+       },
+       {
+        "section": "Sorting",
+        "machine": "Whitness Machine",
+        "tests": 10,
+        "pass": 8,
+        "fail": 2,
+        "pass_pct": 80.0
+       },
+       {
+        "section": "Sorter Final",
+        "machine": "Broken in HEAD RICE TEST",
+        "tests": 2,
+        "pass": 1,
+        "fail": 1,
+        "pass_pct": 50.0
+       },
+       {
+        "section": "Sorter Final",
+        "machine": "Moisture Meter",
+        "tests": 2,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Sorter Final",
+        "machine": "Whiteness Tester",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Sorter Final",
+        "machine": "Rice Whiteness Tester",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Analyzer",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Moister Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 13,
+      "test_params": [
+       {
+        "test": "Milling-Broken",
+        "tests": 17,
+        "pass": 8,
+        "fail": 9,
+        "pass_pct": 47.1
+       },
+       {
+        "test": "Color Test",
+        "tests": 8,
+        "pass": 3,
+        "fail": 5,
+        "pass_pct": 37.5
+       },
+       {
+        "test": "Whiteness Test",
+        "tests": 16,
+        "pass": 13,
+        "fail": 3,
+        "pass_pct": 81.2
+       },
+       {
+        "test": "Milling-Whiteness",
+        "tests": 6,
+        "pass": 3,
+        "fail": 3,
+        "pass_pct": 50.0
+       },
+       {
+        "test": "Rice - Moisture",
+        "tests": 17,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Whitness Test",
+        "tests": 3,
+        "pass": 1,
+        "fail": 2,
+        "pass_pct": 33.3
+       },
+       {
+        "test": "Head Rice in Rejection (Black & Red) Test",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Milling-Moisture",
+        "tests": 3,
+        "pass": 1,
+        "fail": 1,
+        "pass_pct": 50.0
+       },
+       {
+        "test": "Milling-Admixture",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Moisture Test",
+        "tests": 25,
+        "pass": 25,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Broken in Head Rice Test",
+        "tests": 23,
+        "pass": 23,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Rice - Whiteness",
+        "tests": 10,
+        "pass": 0,
+        "fail": 0,
+        "pass_pct": null
+       },
+       {
+        "test": "Chalky & Immature Test",
+        "tests": 7,
+        "pass": 7,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Admixture Test",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Whitness",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Rice-Moister Test",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 16
      }
     }
    },
@@ -1847,17 +4359,79 @@
      "yesterday": {
       "audits": 0,
       "avg_score": null,
-      "last_audit": null
+      "last_audit": null,
+      "places": [],
+      "places_total": 0
      },
      "mtd": {
       "audits": 28,
       "avg_score": 68.1,
-      "last_audit": "2026-12-27"
+      "last_audit": "2026-12-27",
+      "places": [
+       {
+        "place": "Milling Section",
+        "audits": 8,
+        "avg_score": 78.5,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Maintenance Section",
+        "audits": 7,
+        "avg_score": 79.9,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Dryer and Parboiling Section",
+        "audits": 7,
+        "avg_score": 50.0,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "Warehouse Section",
+        "audits": 6,
+        "avg_score": 61.5,
+        "last_audit": "2026-12-23"
+       }
+      ],
+      "places_total": 4
      },
      "overall": {
       "audits": 1152,
       "avg_score": 36.2,
-      "last_audit": "2026-12-29"
+      "last_audit": "2026-12-29",
+      "places": [
+       {
+        "place": "Milling Section",
+        "audits": 336,
+        "avg_score": 35.9,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "Dryer and Parboiling Section",
+        "audits": 288,
+        "avg_score": 37.1,
+        "last_audit": "2026-12-26"
+       },
+       {
+        "place": "Warehouse Section",
+        "audits": 262,
+        "avg_score": 38.1,
+        "last_audit": "2026-12-23"
+       },
+       {
+        "place": "Maintenance Section",
+        "audits": 248,
+        "avg_score": 33.9,
+        "last_audit": "2026-12-27"
+       },
+       {
+        "place": "Warehouse & Maintenance Section",
+        "audits": 18,
+        "avg_score": 33.3,
+        "last_audit": null
+       }
+      ],
+      "places_total": 5
      }
     }
    },
@@ -1992,21 +4566,171 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 0,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "overall": {
       "tests": 660,
       "pass": 589,
       "fail": 71,
       "pass_pct": 89.2,
-      "dated": 0
+      "dated": 0,
+      "machines": [
+       {
+        "section": "Final Bin",
+        "machine": "Milling Meter",
+        "tests": 217,
+        "pass": 173,
+        "fail": 44,
+        "pass_pct": 79.7
+       },
+       {
+        "section": "Final Bin",
+        "machine": "ElectronicBalance",
+        "tests": 215,
+        "pass": 193,
+        "fail": 22,
+        "pass_pct": 89.8
+       },
+       {
+        "section": "Final Bin",
+        "machine": "Moisture Meter",
+        "tests": 214,
+        "pass": 210,
+        "fail": 4,
+        "pass_pct": 98.1
+       },
+       {
+        "section": "Final Bin",
+        "machine": "Moisture meter",
+        "tests": 8,
+        "pass": 8,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Parboiling",
+        "machine": "ElectronicBalance",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Floor",
+        "machine": "Moisture Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Floor",
+        "machine": "Milling Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Floor",
+        "machine": "ElectronicBalance",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Parboiling",
+        "machine": "Milling Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Sortex",
+        "machine": "Moisture Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 10,
+      "test_params": [
+       {
+        "test": "Rice - Whiteness",
+        "tests": 202,
+        "pass": 160,
+        "fail": 42,
+        "pass_pct": 79.2
+       },
+       {
+        "test": "Rice - Broken",
+        "tests": 216,
+        "pass": 195,
+        "fail": 21,
+        "pass_pct": 90.3
+       },
+       {
+        "test": "Rice - Moisture",
+        "tests": 203,
+        "pass": 200,
+        "fail": 3,
+        "pass_pct": 98.5
+       },
+       {
+        "test": "Milling-Broken",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Moisture %",
+        "tests": 17,
+        "pass": 16,
+        "fail": 1,
+        "pass_pct": 94.1
+       },
+       {
+        "test": "Whiteness Test",
+        "tests": 17,
+        "pass": 16,
+        "fail": 1,
+        "pass_pct": 94.1
+       },
+       {
+        "test": "Rice - Color Test",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Rice - Immature",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 8
      }
     }
    },
@@ -2023,21 +4747,273 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 0,
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "overall": {
       "tests": 692,
       "pass": 634,
       "fail": 58,
       "pass_pct": 91.6,
-      "dated": 0
+      "dated": 0,
+      "machines": [
+       {
+        "section": "Sorting Side",
+        "machine": "Moisture Meter",
+        "tests": 206,
+        "pass": 180,
+        "fail": 26,
+        "pass_pct": 87.4
+       },
+       {
+        "section": "Sorting Side",
+        "machine": "Broken in HEAD RICE TEST",
+        "tests": 205,
+        "pass": 200,
+        "fail": 5,
+        "pass_pct": 97.6
+       },
+       {
+        "section": "Sorting Side",
+        "machine": "Rice Whiteness Tester",
+        "tests": 93,
+        "pass": 80,
+        "fail": 13,
+        "pass_pct": 86.0
+       },
+       {
+        "section": "Sorting Side",
+        "machine": "Manually",
+        "tests": 87,
+        "pass": 81,
+        "fail": 6,
+        "pass_pct": 93.1
+       },
+       {
+        "section": "Sorting Side",
+        "machine": "Whiteness Tester",
+        "tests": 38,
+        "pass": 37,
+        "fail": 1,
+        "pass_pct": 97.4
+       },
+       {
+        "section": "Unloaded Vehicle",
+        "machine": "Manually",
+        "tests": 34,
+        "pass": 30,
+        "fail": 4,
+        "pass_pct": 88.2
+       },
+       {
+        "section": "Unloaded Vehicle",
+        "machine": "Moisture Meter",
+        "tests": 18,
+        "pass": 16,
+        "fail": 2,
+        "pass_pct": 88.9
+       },
+       {
+        "section": "Sorting Side",
+        "machine": "Polish Test",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Paddy",
+        "machine": "Manually",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Unloaded Vehicle",
+        "machine": "Broken in HEAD RICE TEST",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "section": "Loaded Vehicle",
+        "machine": "Moisture Grain Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Rice Whiteness Tester",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Broken in HEAD RICE TEST",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Sorting",
+        "machine": "Moisture Meter",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 14,
+      "test_params": [
+       {
+        "test": "Rice - Moisture",
+        "tests": 206,
+        "pass": 181,
+        "fail": 25,
+        "pass_pct": 87.9
+       },
+       {
+        "test": "Rice - Whiteness",
+        "tests": 131,
+        "pass": 120,
+        "fail": 11,
+        "pass_pct": 91.6
+       },
+       {
+        "test": "Rice - Color Test",
+        "tests": 4,
+        "pass": 0,
+        "fail": 4,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Rice - Broken",
+        "tests": 204,
+        "pass": 201,
+        "fail": 3,
+        "pass_pct": 98.5
+       },
+       {
+        "test": "Raw Material-Admixture",
+        "tests": 16,
+        "pass": 13,
+        "fail": 3,
+        "pass_pct": 81.2
+       },
+       {
+        "test": "Milling-Broken",
+        "tests": 4,
+        "pass": 1,
+        "fail": 3,
+        "pass_pct": 25.0
+       },
+       {
+        "test": "Milling-Whiteness",
+        "tests": 3,
+        "pass": 1,
+        "fail": 2,
+        "pass_pct": 33.3
+       },
+       {
+        "test": "Milling-Moisture",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Milling-Admixture",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Raw Material-Moisture",
+        "tests": 18,
+        "pass": 17,
+        "fail": 1,
+        "pass_pct": 94.4
+       },
+       {
+        "test": "Milling-Color Test",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Rice - Crack/Scratch Test",
+        "tests": 1,
+        "pass": 0,
+        "fail": 1,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Rice - Admixture",
+        "tests": 76,
+        "pass": 76,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Raw Material-Chita",
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Rice - Polish Test",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Raw Material-Admixture Similar",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Raw Material-Spot",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Raw Material-Admixture Adultration",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 18
      }
     }
    },
@@ -2076,21 +5052,299 @@
       "pass": 0,
       "fail": 0,
       "pass_pct": null,
-      "dated": 0
+      "dated": 0,
+      "machines": [],
+      "machines_total": 0,
+      "test_params": [],
+      "test_params_total": 0
      },
      "mtd": {
       "tests": 20,
       "pass": 14,
       "fail": 0,
       "pass_pct": 100.0,
-      "dated": 20
+      "dated": 20,
+      "machines": [
+       {
+        "section": "Final Bin",
+        "machine": "Moisture Meter",
+        "tests": 7,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Final Bin",
+        "machine": "Milling Meter",
+        "tests": 7,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Final Bin",
+        "machine": "ElectronicBalance",
+        "tests": 6,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 3,
+      "test_params": [
+       {
+        "test": "Rice - Moisture",
+        "tests": 7,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Rice - Whiteness",
+        "tests": 7,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Rice - Broken",
+        "tests": 6,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 3
      },
      "overall": {
       "tests": 743,
       "pass": 607,
       "fail": 70,
       "pass_pct": 89.7,
-      "dated": 20
+      "dated": 20,
+      "machines": [
+       {
+        "section": "Final Bin",
+        "machine": "ElectronicBalance",
+        "tests": 216,
+        "pass": 183,
+        "fail": 12,
+        "pass_pct": 93.8
+       },
+       {
+        "section": "Final Bin",
+        "machine": "Moisture Meter",
+        "tests": 212,
+        "pass": 179,
+        "fail": 14,
+        "pass_pct": 92.7
+       },
+       {
+        "section": "Final Bin",
+        "machine": "Milling Meter",
+        "tests": 208,
+        "pass": 153,
+        "fail": 29,
+        "pass_pct": 84.1
+       },
+       {
+        "section": "Milling",
+        "machine": "Moisture Meter",
+        "tests": 26,
+        "pass": 26,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Milling",
+        "machine": "ElectronicBalance",
+        "tests": 25,
+        "pass": 20,
+        "fail": 5,
+        "pass_pct": 80.0
+       },
+       {
+        "section": "Milling",
+        "machine": "Milling Meter",
+        "tests": 24,
+        "pass": 18,
+        "fail": 6,
+        "pass_pct": 75.0
+       },
+       {
+        "section": "Floor",
+        "machine": "ElectronicBalance",
+        "tests": 6,
+        "pass": 4,
+        "fail": 2,
+        "pass_pct": 66.7
+       },
+       {
+        "section": "Field Raw Paddy",
+        "machine": "ElectronicBalance",
+        "tests": 6,
+        "pass": 6,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Floor",
+        "machine": "Moisture Meter",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Parboiling",
+        "machine": "ElectronicBalance",
+        "tests": 4,
+        "pass": 4,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Field Raw Paddy",
+        "machine": "Moisture Meter",
+        "tests": 3,
+        "pass": 2,
+        "fail": 1,
+        "pass_pct": 66.7
+       },
+       {
+        "section": "Parboiling",
+        "machine": "Milling Meter",
+        "tests": 3,
+        "pass": 2,
+        "fail": 1,
+        "pass_pct": 66.7
+       },
+       {
+        "section": "Floor",
+        "machine": "Milling Meter",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "section": "Parboiling",
+        "machine": "Moisture Meter",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "machines_total": 14,
+      "test_params": [
+       {
+        "test": "Rice - Whiteness",
+        "tests": 234,
+        "pass": 176,
+        "fail": 36,
+        "pass_pct": 83.0
+       },
+       {
+        "test": "Rice - Moisture",
+        "tests": 240,
+        "pass": 208,
+        "fail": 13,
+        "pass_pct": 94.1
+       },
+       {
+        "test": "Rice - Broken",
+        "tests": 230,
+        "pass": 199,
+        "fail": 9,
+        "pass_pct": 95.7
+       },
+       {
+        "test": "Rice - Chalky",
+        "tests": 7,
+        "pass": 2,
+        "fail": 5,
+        "pass_pct": 28.6
+       },
+       {
+        "test": "Rice - Color Test",
+        "tests": 9,
+        "pass": 2,
+        "fail": 4,
+        "pass_pct": 33.3
+       },
+       {
+        "test": "Rice - Crack/Scratch Test",
+        "tests": 2,
+        "pass": 0,
+        "fail": 2,
+        "pass_pct": 0.0
+       },
+       {
+        "test": "Raw Material-Immature",
+        "tests": 4,
+        "pass": 3,
+        "fail": 1,
+        "pass_pct": 75.0
+       },
+       {
+        "test": "Rice - Admixture",
+        "tests": 5,
+        "pass": 5,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Raw Material-Tamri",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Rice - Immature",
+        "tests": 3,
+        "pass": 3,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Raw Material-Moisture",
+        "tests": 2,
+        "pass": 2,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Milling-Broken",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Moisture Test",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Whiteness Test",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       },
+       {
+        "test": "Broken in Head Rice Test",
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "pass_pct": 100.0
+       }
+      ],
+      "test_params_total": 15
      }
     }
    },
@@ -2099,17 +5353,104 @@
      "yesterday": {
       "audits": 2,
       "avg_score": 75.0,
-      "last_audit": "2026-12-28"
+      "last_audit": "2026-12-28",
+      "places": [
+       {
+        "place": "Boiled Section",
+        "audits": 1,
+        "avg_score": 75.0,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Aromatic Section",
+        "audits": 1,
+        "avg_score": 75.0,
+        "last_audit": "2026-12-28"
+       }
+      ],
+      "places_total": 2
      },
      "mtd": {
       "audits": 48,
       "avg_score": 64.2,
-      "last_audit": "2026-12-28"
+      "last_audit": "2026-12-28",
+      "places": [
+       {
+        "place": "Aromatic Section",
+        "audits": 19,
+        "avg_score": 62.5,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Boiled Section",
+        "audits": 15,
+        "avg_score": 59.8,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "GL Section",
+        "audits": 14,
+        "avg_score": 71.2,
+        "last_audit": "2026-12-27"
+       }
+      ],
+      "places_total": 3
      },
      "overall": {
       "audits": 1328,
       "avg_score": 70.6,
-      "last_audit": "2026-12-29"
+      "last_audit": "2026-12-29",
+      "places": [
+       {
+        "place": "GL",
+        "audits": 443,
+        "avg_score": 73.0,
+        "last_audit": "2026-11-19"
+       },
+       {
+        "place": "Aromatic Milling",
+        "audits": 436,
+        "avg_score": 69.4,
+        "last_audit": "2026-11-17"
+       },
+       {
+        "place": "Boiled Milling",
+        "audits": 375,
+        "avg_score": 70.1,
+        "last_audit": "2026-11-17"
+       },
+       {
+        "place": "Aromatic Section",
+        "audits": 24,
+        "avg_score": 63.0,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "GL Section",
+        "audits": 21,
+        "avg_score": 69.6,
+        "last_audit": "2026-12-29"
+       },
+       {
+        "place": "Boiled Section",
+        "audits": 19,
+        "avg_score": 61.0,
+        "last_audit": "2026-12-28"
+       },
+       {
+        "place": "Warehouse",
+        "audits": 7,
+        "avg_score": 70.5,
+        "last_audit": "2026-10-04"
+       },
+       {
+        "place": "Boiled Milling, Aromatic Milling",
+        "audits": 3,
+        "avg_score": 79.6,
+        "last_audit": "2025-04-11"
+       }
+      ],
+      "places_total": 8
      }
     }
    },

@@ -18,6 +18,7 @@
   main{padding:20px 24px;max-width:1200px;margin:0 auto}
   section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:18px}
   section h2{margin:0 0 12px;font-size:17px}
+  section h3{margin:16px 0 8px;font-size:14px;color:var(--muted)}
   .nodata{color:var(--muted);font-style:italic}
   table{width:100%;border-collapse:collapse;font-size:14px}
   th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -103,11 +104,11 @@ function renderAll() {
   });
   html += section('OEE — All SBU', rows ? `<table><tr><th>SBU — Section</th><th class="num">OEE</th><th class="num">Performance</th><th class="num">Production</th><th class="num">NPT</th><th class="num">Entries</th><th>NPT reasons</th></tr>${rows}</table>` : '<p class="nodata">No data</p>');
   rows = D.sbus.map(sb => { const f = (D.modules[sb]||{}).five_s?.periods[period];
-    return `<tr><td>${esc(sb)}</td><td class="num">${f&&f.audits?fmt0(f.audits):'—'}</td><td class="num">${f&&f.audits?fmt(f.avg_score):'—'}</td><td>${f&&f.last_audit?f.last_audit:'—'}</td></tr>`; }).join('');
-  html += section('5S Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Audits</th><th class="num">Average score</th><th>Last audit</th></tr>${rows}</table>`);
+    return `<tr><td>${esc(sb)}</td><td class="num">${f&&f.audits?fmt0(f.audits):'—'}</td><td class="num">${f&&f.audits?fmt(f.avg_score):'—'}</td><td class="num">${f&&f.audits?fmt0(f.places_total):'—'}</td><td>${f&&f.last_audit?f.last_audit:'—'}</td></tr>`; }).join('');
+  html += section('5S Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Audits</th><th class="num">Average score</th><th class="num">Audit places</th><th>Last audit</th></tr>${rows}</table><p class="notes">Select a single SBU to see which audit places were audited.</p>`);
   rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
-    return `<tr><td>${esc(sb)}</td><td class="num">${q&&q.tests?fmt0(q.tests):'—'}</td><td class="num">${q&&q.tests?fmt0(q.pass):'—'}</td><td class="num">${q&&q.tests?fmt0(q.fail):'—'}</td><td class="num">${q&&q.tests?fmt(q.pass_pct)+'%':'—'}</td></tr>`; }).join('');
-  html += section('QCP Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th></tr>${rows}</table><p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`);
+    return `<tr><td>${esc(sb)}</td><td class="num">${q&&q.tests?fmt0(q.tests):'—'}</td><td class="num">${q&&q.tests?fmt0(q.pass):'—'}</td><td class="num">${q&&q.tests?fmt0(q.fail):'—'}</td><td class="num">${q&&q.tests?fmt(q.pass_pct)+'%':'—'}</td><td class="num">${q&&q.tests?fmt0(q.machines_total):'—'}</td></tr>`; }).join('');
+  html += section('QCP Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th><th class="num">Section/Machines</th></tr>${rows}</table><p class="notes">Select a single SBU to see section/machine and test parameter detail.</p><p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`);
   rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
     return `<tr><td>${esc(sb)}</td><td class="num">${k?fmt0(k.cards):'—'}</td><td class="num">${k?fmt0(k.completed):'—'}</td><td class="num">${k?fmt0(k.rejected):'—'}</td><td class="num">${k?fmt0(k.ongoing):'—'}</td><td class="num">${m.kaizen?'৳'+fmt0(m.kaizen.cost_savings_bdt):'—'}</td></tr>`; }).join('');
   html += section('Kaizen — All SBU', `<table><tr><th>SBU</th><th class="num">Cards</th><th class="num">Completed</th><th class="num">Rejected</th><th class="num">Ongoing / other</th><th class="num">Cost savings (all time)</th></tr>${rows}</table>`);
@@ -140,17 +141,47 @@ function render() {
 
   // 5S
   const f = m.five_s && m.five_s.periods[period];
-  html += section('5S Audit', f && f.audits ?
-    `<div class="kpis">${kpi('Audits', fmt0(f.audits))}${kpi('Average score', fmt(f.avg_score))}
-     ${kpi('Last audit', f.last_audit || '—')}</div>` : '<p class="nodata">No data</p>');
+  let fiveInner = '<p class="nodata">No data</p>';
+  if (f && f.audits) {
+    fiveInner = `<div class="kpis">${kpi('Audits', fmt0(f.audits))}${kpi('Average score', fmt(f.avg_score))}
+     ${kpi('Last audit', f.last_audit || '—')}${kpi('Audit places', fmt0(f.places_total))}</div>`;
+    if (f.places && f.places.length) {
+      const prows = f.places.map(p => `<tr><td>${esc(p.place)}</td><td class="num">${fmt0(p.audits)}</td>
+        <td class="num">${fmt(p.avg_score)}</td><td>${p.last_audit || '—'}</td></tr>`).join('');
+      fiveInner += `<h3>Audit places — kon kon place e audit hoise</h3>
+        <table><tr><th>Audit place</th><th class="num">Audits</th><th class="num">Average score</th><th>Last audit</th></tr>${prows}</table>` +
+        (f.places_total > f.places.length ? `<p class="notes">Showing top ${f.places.length} of ${fmt0(f.places_total)} audit places (by audits).</p>` : '');
+    }
+  }
+  html += section('5S Audit', fiveInner);
 
   // QCP
   const q = m.qcp && m.qcp.periods[period];
-  html += section('QCP Audit', q && q.tests ?
-    `<div class="kpis">${kpi('Tests', fmt0(q.tests))}${kpi('Pass', fmt0(q.pass))}
+  let qcpInner = '<p class="nodata">No data</p>';
+  if (q && q.tests) {
+    qcpInner = `<div class="kpis">${kpi('Tests', fmt0(q.tests))}${kpi('Pass', fmt0(q.pass))}
      ${kpi('Fail', fmt0(q.fail))}${kpi('Pass %', fmt(q.pass_pct) + '%')}</div>
-     <p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`
-    : '<p class="nodata">No data</p>');
+     <p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`;
+    if (q.machines && q.machines.length) {
+      const mrows = q.machines.map(g => `<tr><td>${esc(g.section)}</td><td>${esc(g.machine)}</td>
+        <td class="num">${fmt0(g.tests)}</td><td class="num">${fmt0(g.pass)}</td>
+        <td class="num">${g.fail ? '<span class="hot">' + fmt0(g.fail) + '</span>' : '0'}</td>
+        <td class="num">${g.pass_pct === null ? '—' : fmt(g.pass_pct) + '%'}</td></tr>`).join('');
+      qcpInner += `<h3>Section / Machine — kothay test hoise</h3>
+        <table><tr><th>Section</th><th>Machine</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th></tr>${mrows}</table>` +
+        (q.machines_total > q.machines.length ? `<p class="notes">Showing top ${q.machines.length} of ${fmt0(q.machines_total)} section/machine combinations (by tests).</p>` : '');
+    }
+    if (q.test_params && q.test_params.length) {
+      const trows = q.test_params.map(g => `<tr><td>${esc(g.test)}</td>
+        <td class="num">${fmt0(g.tests)}</td><td class="num">${fmt0(g.pass)}</td>
+        <td class="num">${g.fail ? '<span class="hot">' + fmt0(g.fail) + '</span>' : '0'}</td>
+        <td class="num">${g.pass_pct === null ? '—' : fmt(g.pass_pct) + '%'}</td></tr>`).join('');
+      qcpInner += `<h3>Test parameters (most fails first)</h3>
+        <table><tr><th>Test parameter</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th></tr>${trows}</table>` +
+        (q.test_params_total > q.test_params.length ? `<p class="notes">Showing top ${q.test_params.length} of ${fmt0(q.test_params_total)} test parameters (by fails).</p>` : '');
+    }
+  }
+  html += section('QCP Audit', qcpInner);
 
   // Kaizen
   const k = m.kaizen && m.kaizen.periods[period];
