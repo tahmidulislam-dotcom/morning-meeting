@@ -1,0 +1,2127 @@
+{
+ "generated_at": "2026-12-29T16:18:03+06:00",
+ "yesterday": "2026-12-28",
+ "mtd_range": [
+  "2026-12-01",
+  "2026-12-28"
+ ],
+ "sbus": [
+  "AAFL",
+  "ACCL",
+  "AEFML",
+  "AEL (Flour)",
+  "AEL (Mustard Oil)",
+  "AIL",
+  "ALEL",
+  "APFIL",
+  "ARMCL",
+  "FAL",
+  "HRML",
+  "KRAL",
+  "MRML"
+ ],
+ "modules": {
+  "AAFL": {
+   "oee": [
+    {
+     "name": "AAFL",
+     "periods": {
+      "yesterday": {
+       "entries": 9,
+       "oee": 0.0,
+       "performance": 0.0,
+       "npt_pct": 0.0,
+       "npt_min": 0,
+       "production": 165.1,
+       "unit": "MT",
+       "reasons": {}
+      },
+      "mtd": {
+       "entries": 664,
+       "oee": 53.2,
+       "performance": 62.1,
+       "npt_pct": 12.8,
+       "npt_min": 20709,
+       "production": 11593.9,
+       "unit": "MT",
+       "reasons": {
+        "In-Process Setup": 8400,
+        "Others": 4460,
+        "Production Problems": 3155,
+        "Mechanical Breakdown": 1615,
+        "Raw Material Shortage": 1400,
+        "REB Shutdown": 1249,
+        "Electrical Breakdown": 430
+       }
+      },
+      "overall": {
+       "entries": 14838,
+       "oee": 40.6,
+       "performance": 62.2,
+       "npt_pct": 28.8,
+       "npt_min": 1455562,
+       "production": 224409.2,
+       "unit": "MT",
+       "reasons": {
+        "In-Process Setup": 368976,
+        "Raw Material Shortage": 206283,
+        "Others": 168892,
+        "Unavailable Order": 155675,
+        "Production Problems": 149831,
+        "Mechanical Breakdown": 98878,
+        "REB Shutdown": 95645,
+        "Warehouse Block": 85335,
+        "QCO": 72128,
+        "Electrical Breakdown": 32747,
+        "Utility": 24532
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": {
+    "cost_savings_bdt": 12083394,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "overall": {
+      "cards": 147,
+      "completed": 94,
+      "rejected": 52,
+      "ongoing": 1
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "overall": {
+      "tests": 996,
+      "pass": 719,
+      "fail": 218,
+      "pass_pct": 76.7,
+      "dated": 0
+     }
+    }
+   },
+   "five_s": {
+    "periods": {
+     "yesterday": {
+      "audits": 0,
+      "avg_score": null,
+      "last_audit": null
+     },
+     "mtd": {
+      "audits": 0,
+      "avg_score": null,
+      "last_audit": null
+     },
+     "overall": {
+      "audits": 804,
+      "avg_score": 57.2,
+      "last_audit": "2026-10-28"
+     }
+    }
+   },
+   "standardization": null
+  },
+  "ACCL": {
+   "oee": [
+    {
+     "name": "ACCL VRM",
+     "periods": {
+      "yesterday": {
+       "entries": 8,
+       "oee": 33.6,
+       "performance": 79.8,
+       "npt_pct": 56.8,
+       "npt_min": 1535,
+       "production": 2393.0,
+       "unit": "MT",
+       "reasons": {
+        "Warehouse Block": 1440,
+        "Electrical Breakdown": 55,
+        "Others": 40
+       }
+      },
+      "mtd": {
+       "entries": 232,
+       "oee": 59.2,
+       "performance": 90.1,
+       "npt_pct": 32.4,
+       "npt_min": 25280,
+       "production": 127905.0,
+       "unit": "MT",
+       "reasons": {
+        "Warehouse Block": 21545,
+        "Others": 1220,
+        "Mechanical Breakdown": 1160,
+        "Utility (Electricity)": 1150,
+        "In-Process Setup": 150,
+        "Electrical Breakdown": 55
+       }
+      },
+      "overall": {
+       "entries": 6368,
+       "oee": 72.4,
+       "performance": 91.3,
+       "npt_pct": 19.8,
+       "npt_min": 385481,
+       "production": 3922976.5,
+       "unit": "MT",
+       "reasons": {
+        "Warehouse Block": 139775,
+        "Utility (Electricity)": 108845,
+        "Mechanical Breakdown": 49855,
+        "Others": 41216,
+        "Electrical Breakdown": 32433,
+        "In-Process Setup": 7492,
+        "Raw Material Shortage": 5370,
+        "Utility (Gas)": 855
+       }
+      }
+     },
+     "subsections": [
+      {
+       "name": "VRM-1",
+       "periods": {
+        "yesterday": {
+         "entries": 4,
+         "oee": 67.1,
+         "performance": 79.8,
+         "npt_pct": 13.5,
+         "npt_min": 95,
+         "production": 2393.0,
+         "unit": "MT",
+         "reasons": {
+          "Electrical Breakdown": 55,
+          "Others": 40
+         }
+        },
+        "mtd": {
+         "entries": 112,
+         "oee": 56.6,
+         "performance": 88.9,
+         "npt_pct": 34.4,
+         "npt_min": 13195,
+         "production": 48777.0,
+         "unit": "MT",
+         "reasons": {
+          "Warehouse Block": 11460,
+          "Utility (Electricity)": 715,
+          "Others": 685,
+          "Mechanical Breakdown": 260,
+          "Electrical Breakdown": 55,
+          "In-Process Setup": 20
+         }
+        },
+        "overall": {
+         "entries": 3047,
+         "oee": 70.1,
+         "performance": 91.6,
+         "npt_pct": 23.9,
+         "npt_min": 209174,
+         "production": 1399005.6,
+         "unit": "MT",
+         "reasons": {
+          "Warehouse Block": 86840,
+          "Utility (Electricity)": 55160,
+          "Others": 23485,
+          "Electrical Breakdown": 23300,
+          "Mechanical Breakdown": 12305,
+          "In-Process Setup": 4219,
+          "Raw Material Shortage": 3370,
+          "Utility (Gas)": 855
+         }
+        }
+       }
+      },
+      {
+       "name": "VRM-2",
+       "periods": {
+        "yesterday": {
+         "entries": 4,
+         "oee": 0.0,
+         "performance": null,
+         "npt_pct": 100.0,
+         "npt_min": 1440,
+         "production": 0.0,
+         "unit": "MT",
+         "reasons": {
+          "Warehouse Block": 1440
+         }
+        },
+        "mtd": {
+         "entries": 120,
+         "oee": 61.7,
+         "performance": 91.1,
+         "npt_pct": 30.4,
+         "npt_min": 12085,
+         "production": 79128.0,
+         "unit": "MT",
+         "reasons": {
+          "Warehouse Block": 10085,
+          "Mechanical Breakdown": 900,
+          "Others": 535,
+          "Utility (Electricity)": 435,
+          "In-Process Setup": 130
+         }
+        },
+        "overall": {
+         "entries": 3321,
+         "oee": 74.2,
+         "performance": 91.1,
+         "npt_pct": 16.5,
+         "npt_min": 176307,
+         "production": 2523970.9,
+         "unit": "MT",
+         "reasons": {
+          "Utility (Electricity)": 53685,
+          "Warehouse Block": 52935,
+          "Mechanical Breakdown": 37550,
+          "Others": 17731,
+          "Electrical Breakdown": 9133,
+          "In-Process Setup": 3273,
+          "Raw Material Shortage": 2000
+         }
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "kaizen": {
+    "cost_savings_bdt": 149987,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 3,
+      "completed": 1,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "overall": {
+      "cards": 170,
+      "completed": 84,
+      "rejected": 70,
+      "ongoing": 12
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 25,
+      "pass": 4,
+      "fail": 0,
+      "pass_pct": 100.0,
+      "dated": 25
+     },
+     "overall": {
+      "tests": 1044,
+      "pass": 720,
+      "fail": 238,
+      "pass_pct": 75.2,
+      "dated": 25
+     }
+    }
+   },
+   "five_s": {
+    "periods": {
+     "yesterday": {
+      "audits": 0,
+      "avg_score": null,
+      "last_audit": null
+     },
+     "mtd": {
+      "audits": 43,
+      "avg_score": 78.3,
+      "last_audit": "2026-12-27"
+     },
+     "overall": {
+      "audits": 931,
+      "avg_score": 70.4,
+      "last_audit": "2026-12-29"
+     }
+    }
+   },
+   "standardization": {
+    "periods": {
+     "yesterday": {
+      "topics": 0,
+      "avg_score": null,
+      "last_training": null
+     },
+     "mtd": {
+      "topics": 0,
+      "avg_score": null,
+      "last_training": null
+     },
+     "overall": {
+      "topics": 6,
+      "avg_score": null,
+      "last_training": null
+     }
+    }
+   }
+  },
+  "AEFML": {
+   "oee": null,
+   "kaizen": null,
+   "qcp": null,
+   "five_s": null,
+   "standardization": null
+  },
+  "AEL (Flour)": {
+   "oee": [
+    {
+     "name": "AEL (Flour)",
+     "periods": {
+      "yesterday": {
+       "entries": 4,
+       "oee": 99.7,
+       "performance": 100.0,
+       "npt_pct": 0.5,
+       "npt_min": 9,
+       "production": 422.0,
+       "unit": "MT",
+       "reasons": {
+        "Others": 9
+       }
+      },
+      "mtd": {
+       "entries": 122,
+       "oee": 90.1,
+       "performance": 102.4,
+       "npt_pct": 10.5,
+       "npt_min": 4892,
+       "production": 9506.0,
+       "unit": "MT",
+       "reasons": {
+        "Warehouse Block": 2968,
+        "Others": 689,
+        "Utility (Electricity)": 554,
+        "In-Process Setup": 258,
+        "Mechanical Breakdown": 220,
+        "Electrical Breakdown": 188
+       }
+      },
+      "overall": {
+       "entries": 3039,
+       "oee": 78.0,
+       "performance": 99.5,
+       "npt_pct": 21.1,
+       "npt_min": 233098,
+       "production": 212880.6,
+       "unit": "MT",
+       "reasons": {
+        "Utility (Electricity)": 72031,
+        "Unavailable Order": 67876,
+        "Warehouse Block": 39394,
+        "Electrical Breakdown": 16717,
+        "Others": 15824,
+        "In-Process Setup": 10721,
+        "Mechanical Breakdown": 10512
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": {
+    "cost_savings_bdt": 21521714,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "overall": {
+      "cards": 138,
+      "completed": 84,
+      "rejected": 48,
+      "ongoing": 6
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 53,
+      "pass": 53,
+      "fail": 0,
+      "pass_pct": 100.0,
+      "dated": 53
+     },
+     "overall": {
+      "tests": 1164,
+      "pass": 1134,
+      "fail": 30,
+      "pass_pct": 97.4,
+      "dated": 1158
+     }
+    }
+   },
+   "five_s": null,
+   "standardization": null
+  },
+  "AEL (Mustard Oil)": {
+   "oee": null,
+   "kaizen": null,
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "overall": {
+      "tests": 259,
+      "pass": 259,
+      "fail": 0,
+      "pass_pct": 100.0,
+      "dated": 0
+     }
+    }
+   },
+   "five_s": null,
+   "standardization": null
+  },
+  "AIL": {
+   "oee": [
+    {
+     "name": "AIL SMS",
+     "periods": {
+      "yesterday": {
+       "entries": 12,
+       "oee": 71.5,
+       "performance": 74.9,
+       "npt_pct": 0.0,
+       "npt_min": 0,
+       "production": 1017.3,
+       "unit": "MT",
+       "reasons": {}
+      },
+      "mtd": {
+       "entries": 332,
+       "oee": 18.8,
+       "performance": 20.4,
+       "npt_pct": 0.8,
+       "npt_min": 1088,
+       "production": 7394.6,
+       "unit": "MT",
+       "reasons": {
+        "Utility (Electricity)": 440,
+        "Raw Material Shortage": 278,
+        "In-Process Setup": 220,
+        "Electrical Breakdown": 90,
+        "Warehouse Block": 60
+       }
+      },
+      "overall": {
+       "entries": 8945,
+       "oee": 56.7,
+       "performance": 62.8,
+       "npt_pct": 12.2,
+       "npt_min": 510086,
+       "production": 658597.0,
+       "unit": "MT",
+       "reasons": {
+        "Utility (Electricity)": 258373,
+        "Raw Material Shortage": 173730,
+        "Electrical Breakdown": 34036,
+        "Others": 17107,
+        "Mechanical Breakdown": 11396,
+        "QCO": 7661,
+        "In-Process Setup": 5842,
+        "Warehouse Block": 1941
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": {
+    "cost_savings_bdt": 10415188,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 1,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "overall": {
+      "cards": 204,
+      "completed": 141,
+      "rejected": 55,
+      "ongoing": 5
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 8,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 8
+     },
+     "overall": {
+      "tests": 1930,
+      "pass": 1903,
+      "fail": 19,
+      "pass_pct": 99.0,
+      "dated": 8
+     }
+    }
+   },
+   "five_s": {
+    "periods": {
+     "yesterday": {
+      "audits": 0,
+      "avg_score": null,
+      "last_audit": null
+     },
+     "mtd": {
+      "audits": 20,
+      "avg_score": 67.3,
+      "last_audit": "2026-12-27"
+     },
+     "overall": {
+      "audits": 891,
+      "avg_score": 67.9,
+      "last_audit": "2026-12-29"
+     }
+    }
+   },
+   "standardization": {
+    "periods": {
+     "yesterday": {
+      "topics": 0,
+      "avg_score": null,
+      "last_training": null
+     },
+     "mtd": {
+      "topics": 0,
+      "avg_score": null,
+      "last_training": null
+     },
+     "overall": {
+      "topics": 1,
+      "avg_score": 80.0,
+      "last_training": "2026-11-23"
+     }
+    }
+   }
+  },
+  "ALEL": {
+   "oee": [
+    {
+     "name": "ALEL (Light)",
+     "periods": {
+      "yesterday": {
+       "entries": 40,
+       "oee": 77.3,
+       "performance": 93.8,
+       "npt_pct": 15.4,
+       "npt_min": 4075,
+       "production": 92964.0,
+       "unit": "PCS",
+       "reasons": {
+        "Others": 2279,
+        "Mold Change": 966,
+        "Color Change": 380,
+        "Machine Breakdown": 250,
+        "Mold Problem": 200
+       }
+      },
+      "mtd": {
+       "entries": 713,
+       "oee": 76.0,
+       "performance": 90.9,
+       "npt_pct": 14.4,
+       "npt_min": 67569,
+       "production": 2885883.0,
+       "unit": "PCS",
+       "reasons": {
+        "Others": 12303,
+        "Mold Change": 10138,
+        "Mold Problem": 9936,
+        "Colour Problem": 4405,
+        "Cutting Issue": 4402,
+        "Nozzle Jam": 3430,
+        "Power Failure": 3176,
+        "Material Shortage": 2016,
+        "Robot Setup": 1963,
+        "Operator Shortage": 1680,
+        "Material Hit": 1547,
+        "Color Change": 1318,
+        "Resin Hit": 1286,
+        "Nozzle Heater Problem": 1146,
+        "Hopper Dryer Problem": 1062,
+        "Nozzle Metal Jam": 974,
+        "Mold Chnage": 950,
+        "Power Problem": 730,
+        "Robot Problem": 701,
+        "Heater Problem": 578,
+        "Nozzle  Metal Jam": 555,
+        "Machine Breakdown": 501,
+        "Colour Issue": 479,
+        "Resin Shortage": 431,
+        "Colour Change": 340,
+        "Machine Problem": 339,
+        "Rebot Problem": 221,
+        "Unaccounted": 215,
+        "Mold Prroblem": 213,
+        "Unplanned": 153,
+        "Electrical Problem": 148,
+        "Hydraulic Problem": 100,
+        "Planned": 75,
+        "Mixture Problem": 58
+       }
+      },
+      "overall": {
+       "entries": 4753,
+       "oee": 71.6,
+       "performance": 85.1,
+       "npt_pct": 58.0,
+       "npt_min": 3191570,
+       "production": 14749278.6,
+       "unit": "PCS",
+       "reasons": {
+        "80000": 158400,
+        "Others": 135679,
+        "Mold Change": 80352,
+        "14000": 76403,
+        "33500": 66000,
+        "46500": 66000,
+        "10500": 54397,
+        "Mold Problem": 47265,
+        "23000": 46360,
+        "21000": 42720,
+        "34000": 35200,
+        "17500": 35200,
+        "34200": 34249,
+        "16900": 33942,
+        "33300": 33347,
+        "31900": 32492,
+        "31000": 31680,
+        "29200": 31680,
+        "31500": 31680,
+        "27200": 31680,
+        "15300": 31169,
+        "14800": 29700,
+        "14300": 28800,
+        "13900": 28056,
+        "8000": 25019,
+        "9400": 24619,
+        "8600": 24300,
+        "11500": 24014,
+        "23700": 23760,
+        "23600": 23760,
+        "4000": 23721,
+        "16000": 23180,
+        "7150": 23180,
+        "21990": 23180,
+        "23100": 23180,
+        "23170": 23180,
+        "21700": 23180,
+        "10200": 23109,
+        "10600": 23001,
+        "19000": 22629,
+        "22600": 22629,
+        "21500": 22629,
+        "9000": 21874,
+        "2000": 20094,
+        "14900": 19800,
+        "No Problem": 18772,
+        "8200": 18237,
+        "Nozzle Jam": 18233,
+        "12180": 17600,
+        "2400": 17287,
+        "15576": 16971,
+        "16960": 16971,
+        "16500": 16674,
+        "16600": 16674,
+        "3100": 16194,
+        "15780": 15840,
+        "15700": 15840,
+        "1400": 15685,
+        "12750": 15600,
+        "5448": 15329,
+        "Resin Hit": 15285,
+        "15000": 15086,
+        "4400": 14400,
+        "9900": 14400,
+        "Colour Problem": 14378,
+        "1200": 13847,
+        "8300": 13774,
+        "13760": 13774,
+        "13000": 13481,
+        "12700": 13200,
+        "4390": 13200,
+        "3200": 13025,
+        "Power Problem": 12687,
+        "12400": 12672,
+        "12650": 12672,
+        "7195": 12672,
+        "1800": 12567,
+        "12300": 12424,
+        "9800": 12424,
+        "1600": 12273,
+        "Robot Setup": 12246,
+        "12000": 12185,
+        "12170": 12185,
+        "9500": 12185,
+        "11700": 11880,
+        "5776": 11733,
+        "11000": 11345,
+        "11214": 11314,
+        "1300": 11060,
+        "1000": 10984,
+        "600": 10970,
+        "10700": 10924,
+        "10800": 10924,
+        "7860": 10924,
+        "8100": 10924,
+        "10750": 10800,
+        "8700": 10560,
+        "7300": 10560,
+        "10540": 10560,
+        "5270": 10560,
+        "3400": 10483,
+        "4880": 10412,
+        "8760": 10119,
+        "6900": 9900,
+        "9880": 9900,
+        "4650": 9769,
+        "2320": 9627,
+        "6100": 9600,
+        "9200": 9216,
+        "7600": 9051,
+        "4380": 8800,
+        "8770": 8800,
+        "700": 8784,
+        "7800": 8562,
+        "7200": 8160,
+        "7900": 7920,
+        "7726": 7727,
+        "Mixture Problem": 7664,
+        "3000": 7553,
+        "6600": 7543,
+        "1500": 7457,
+        "Material Hit": 7166,
+        "2170": 6885,
+        "900": 6818,
+        "1900": 6600,
+        "2130": 6423,
+        "6300": 6322,
+        "1970": 6289,
+        "2040": 6252,
+        "300": 5872,
+        "5700": 5867,
+        "2700": 5720,
+        "4350": 5657,
+        "4820": 5657,
+        "5300": 5657,
+        "2300": 5629,
+        "5440": 5462,
+        "5220": 5280,
+        "4800": 5280,
+        "4688": 5280,
+        "5260": 5280,
+        "4730": 5200,
+        "3600": 5110,
+        "5100": 5110,
+        "1180": 5002,
+        "4940": 4950,
+        "Mold Chnage": 4937,
+        "2250": 4884,
+        "2160": 4874,
+        "2855": 4800,
+        "4740": 4800,
+        "2742": 4800,
+        "4700": 4800,
+        "2280": 4722,
+        "4640": 4659,
+        "2100": 4526,
+        "4520": 4526,
+        "4500": 4526,
+        "2072": 4470,
+        "450": 4463,
+        "Cutting Issue": 4402,
+        "2190": 4400,
+        "950": 4309,
+        "Hit Problem": 4306,
+        "4140": 4181,
+        "2070": 4168,
+        "3900": 3960,
+        "1100": 3933,
+        "1460": 3784,
+        "1480": 3702,
+        "540": 3618,
+        "680": 3539,
+        "1580": 3470,
+        "2550": 3443,
+        "Resin Problem": 3328,
+        "Fitting Problem": 3314,
+        "120": 3269,
+        "Power Failure": 3176,
+        "3150": 3168,
+        "2498": 3168,
+        "570": 3094,
+        "870": 3077,
+        "480": 3062,
+        "800": 3040,
+        "500": 2905,
+        "790": 2874,
+        "760": 2828,
+        "910": 2763,
+        "750": 2711,
+        "2420": 2640,
+        "2590": 2640,
+        "2540": 2640,
+        "2600": 2640,
+        "Unaccounted": 2639,
+        "2500": 2555,
+        "Mixture Short": 2527,
+        "2460": 2475,
+        "1440": 2475,
+        "2350": 2475,
+        "2416": 2475,
+        "2450": 2475,
+        "2132": 2475,
+        "Product Problem": 2452,
+        "1906": 2400,
+        "2370": 2376,
+        "Unplanned": 2373,
+        "2234": 2329,
+        "1983": 2329,
+        "2116": 2329,
+        "1990": 2263,
+        "2248": 2263,
+        "2240": 2263,
+        "1120": 2262,
+        "Nozzle Heater Problem": 2250,
+        "880": 2210,
+        "2050": 2200,
+        "Robot Setup Setup Setup Problem": 2190,
+        "1860": 2141,
+        "2080": 2141,
+        "1750": 2141,
+        "2064": 2141,
+        "1850": 2084,
+        "1920": 2084,
+        "2020": 2084,
+        "1690": 2084,
+        "1780": 2084,
+        "1942": 2084,
+        "2060": 2084,
+        "400": 2048,
+        "Material Shortage": 2030,
+        "1700": 1980,
+        "1140": 1980,
+        "1340": 1980,
+        "1960": 1980,
+        "1620": 1980,
+        "650": 1952,
+        "1005": 1932,
+        "Manpower Problem": 1913,
+        "200": 1887,
+        "1050": 1886,
+        "940": 1886,
+        "1394": 1842,
+        "620": 1800,
+        "1760": 1800,
+        "212": 1722,
+        "810": 1686,
+        "130": 1685,
+        "1150": 1685,
+        "Operator Shortage": 1680,
+        "Hopper Drier": 1666,
+        "1640": 1650,
+        "850": 1616,
+        "Color Problem": 1594,
+        "1590": 1584,
+        "560": 1584,
+        "1320": 1584,
+        "Planing": 1534,
+        "610": 1524,
+        "1495": 1523,
+        "1470": 1523,
+        "1510": 1523,
+        "755": 1467,
+        "1068": 1467,
+        "1396": 1467,
+        "365": 1466,
+        "403": 1466,
+        "338": 1466,
+        "380": 1466,
+        "Nozzel Jam": 1466,
+        "1080": 1440,
+        "590": 1390,
+        "695": 1390,
+        "Power Not Availble": 1387,
+        "1240": 1366,
+        "1210": 1366,
+        "1360": 1366,
+        "1280": 1320,
+        "920": 1320,
+        "Color Change": 1318,
+        "1250": 1277,
+        "Not Specified": 1277,
+        "House Keeping": 1257,
+        "1190": 1218,
+        "Heater Problem": 1185,
+        "270": 1182,
+        "Mixer Problem": 1175,
+        "Mold Poblem": 1168,
+        "Mold Prroblem": 1137,
+        "1040": 1131,
+        "958": 1131,
+        "428": 1131,
+        "1056": 1131,
+        "1090": 1108,
+        "Nozzel Problem": 1077,
+        "Hopper Dryer Problem": 1062,
+        "Nozzle Metal Jam": 974,
+        "388": 966,
+        "286": 966,
+        "Inventory": 953,
+        "930": 943,
+        "Manpower Short": 918,
+        "Planning": 889,
+        "587": 880,
+        "860": 880,
+        "452": 843,
+        "182": 825,
+        "420": 825,
+        "580": 825,
+        "638": 825,
+        "Robot Problem": 805,
+        "Planned": 774,
+        "630": 762,
+        "740": 762,
+        "720": 762,
+        "Nozzle  Metal Jam": 752,
+        "350": 741,
+        "Qc Pending": 737,
+        "Flash Cutting Problem": 730,
+        "Hit Problem, Nozzel Problem": 713,
+        "501": 707,
+        "Mold Change, Sample": 686,
+        "Machine Problem": 621,
+        "Cavity Jam": 579,
+        "Qc Not Ok (Color)": 572,
+        "Mold Chane": 570,
+        "Mold Change, Planning": 554,
+        "Machine Breakdown": 536,
+        "530": 535,
+        "Planing Late": 533,
+        "Product Jam": 529,
+        "470": 528,
+        "170": 528,
+        "Demand Ok": 526,
+        "Mixture Short Problem": 505,
+        "Colour Issue": 479,
+        "Preventive Maintence": 460,
+        "Robot Setup Setup Setup Problem, Nozzel Problem": 460,
+        "Demand Clear": 452,
+        "440": 443,
+        "Nozzle Jan": 441,
+        "Collor Problem": 440,
+        "Machine Change": 438,
+        "Resin Shortage": 431,
+        "Mold Changeb": 426,
+        "340": 415,
+        "Resin Short, Sample": 415,
+        "Pin Broken": 408,
+        "Runner Problem": 402,
+        "Resin Hit Problem": 390,
+        "370": 379,
+        "216": 372,
+        "Mixer Problem + Mold Problem": 360,
+        "Sample Problem, Mold Change": 352,
+        "Runner Bush Problem": 348,
+        "Colour Change": 340,
+        "297": 340,
+        "Not Specified In Report": 335,
+        "Power Problem, Nozzel Jam": 327,
+        "Mold Exchange": 327,
+        "Man Power": 327,
+        "Metarial Hit": 325,
+        "Mold Problem, Robot Setup Setup Setup Problem, Nozzel Jam": 321,
+        "Rresin Hit": 316,
+        "Material Problem": 312,
+        "Housekeeping": 310,
+        "Plan Late": 310,
+        "Qc Not Approved": 309,
+        "Mresin Hit": 295,
+        "70": 272,
+        "Material  Hit": 252,
+        "Product Jam, Mold Problem": 249,
+        "Robot Setup Setup Setup Connection Problem": 240,
+        "Mixer Short": 239,
+        "New Op": 230,
+        "Mold Change + House Keeping": 229,
+        "Resin Hit, Product Problem": 228,
+        "Rebot Problem": 221,
+        "Molda Change": 220,
+        "Resin + Product Problem": 210,
+        "Mixture Hit Problem": 209,
+        "Sample Issue": 195,
+        "Robot Setup Setup Setup Poblem": 193,
+        "Power Problem, Hit Probelm": 188,
+        "Water Line Problem": 186,
+        "Power Problem, Color Problem": 180,
+        "Robot Setup Setup Setup Problem, Oil Spot Problem": 179,
+        "Over Hit": 174,
+        "Operator Problem": 172,
+        "Sample Problem": 168,
+        "Mold Change, Operator Problem": 162,
+        "Electrical Problem": 148,
+        "Mixture, Inventory": 127,
+        "Oil Short": 127,
+        "Nozzel, Resin": 127,
+        "100": 120,
+        "Man Power Short": 118,
+        "2 Times Nozzel Jam": 118,
+        "Robot Setup Setup Setup Connection": 118,
+        "Rebot Setup": 112,
+        "Robot Setup Setup Setup, Nozzel Problem": 110,
+        "Product Color": 108,
+        "Sample Purpose": 108,
+        "Poduct Jam": 102,
+        "Hydraulic Problem": 100,
+        "Nozle Heater Problem": 98,
+        "Mold Change, Robot Setup": 98,
+        "5 Times Nozzel Jam": 93,
+        "Nozlle Jam": 93,
+        "Resin Heat, Sample": 77,
+        "Resin Mixture, Nozzel Clear": 77,
+        "Resin Color Problem": 74,
+        "Hopper Dryier": 67,
+        "Hopper Dryer": 67,
+        "Lunch Time": 64,
+        "Nozzle Problem": 60,
+        "Injector Problem": 35,
+        "Robot Setup Setup Setup Setting": 33,
+        "Low Hit": 15
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": null,
+   "qcp": null,
+   "five_s": null,
+   "standardization": null
+  },
+  "APFIL": {
+   "oee": [
+    {
+     "name": "APFIL Tape Line",
+     "periods": {
+      "yesterday": {
+       "entries": 6,
+       "oee": 92.3,
+       "performance": 93.3,
+       "npt_pct": 0.0,
+       "npt_min": 0,
+       "production": 7236.0,
+       "unit": "KG",
+       "reasons": {}
+      },
+      "mtd": {
+       "entries": 402,
+       "oee": 86.3,
+       "performance": 95.4,
+       "npt_pct": 4.8,
+       "npt_min": 4288,
+       "production": 588769.0,
+       "unit": "KG",
+       "reasons": {
+        "QCO": 2775,
+        "Utility (Electricity)": 922,
+        "Electrical Breakdown": 334,
+        "Mechanical Breakdown": 257
+       }
+      },
+      "overall": {
+       "entries": 3301,
+       "oee": 83.2,
+       "performance": 89.8,
+       "npt_pct": 5.2,
+       "npt_min": 45107,
+       "production": 4596422.9,
+       "unit": "KG",
+       "reasons": {
+        "QCO": 17889,
+        "Utility (Electricity)": 15665,
+        "Electrical Breakdown": 7919,
+        "Mechanical Breakdown": 3125,
+        "Unavailable Order": 336,
+        "In-Process Setup": 336
+       }
+      }
+     }
+    },
+    {
+     "name": "APFIL Loom Unit-1",
+     "periods": {
+      "yesterday": {
+       "entries": 153,
+       "oee": 84.1,
+       "performance": 84.1,
+       "npt_pct": 0.0,
+       "npt_min": 0,
+       "production": 169374.0,
+       "unit": "MTR",
+       "reasons": {}
+      },
+      "mtd": {
+       "entries": 4132,
+       "oee": 74.8,
+       "performance": 74.9,
+       "npt_pct": 0.0,
+       "npt_min": 0,
+       "production": 4043347.9,
+       "unit": "MTR",
+       "reasons": {}
+      },
+      "overall": {
+       "entries": 21166,
+       "oee": 71.4,
+       "performance": 72.2,
+       "npt_pct": 1.4,
+       "npt_min": 133561,
+       "production": 19826449.9,
+       "unit": "MTR",
+       "reasons": {
+        "Raw Material Shortage": 83920,
+        "In-Process Setup": 34110,
+        "Utility (Electricity)": 12325,
+        "Mechanical Breakdown": 3206
+       }
+      }
+     }
+    },
+    {
+     "name": "APFIL Loom Unit-2",
+     "periods": {
+      "yesterday": {
+       "entries": 114,
+       "oee": 85.2,
+       "performance": 90.8,
+       "npt_pct": 11.0,
+       "npt_min": 5840,
+       "production": 105672.0,
+       "unit": "MTR",
+       "reasons": {
+        "In-Process Setup": 5740,
+        "Mechanical Breakdown": 100
+       }
+      },
+      "mtd": {
+       "entries": 3079,
+       "oee": 83.9,
+       "performance": 91.1,
+       "npt_pct": 8.5,
+       "npt_min": 118144,
+       "production": 2857033.0,
+       "unit": "MTR",
+       "reasons": {
+        "In-Process Setup": 86740,
+        "Raw Material Shortage": 21480,
+        "Mechanical Breakdown": 5334,
+        "Utility (Electricity)": 3610,
+        "QCO": 520,
+        "Electrical Breakdown": 460
+       }
+      },
+      "overall": {
+       "entries": 17101,
+       "oee": 82.9,
+       "performance": 89.7,
+       "npt_pct": 8.6,
+       "npt_min": 665096,
+       "production": 15678949.0,
+       "unit": "MTR",
+       "reasons": {
+        "In-Process Setup": 392159,
+        "Raw Material Shortage": 129810,
+        "Utility (Electricity)": 104020,
+        "Mechanical Breakdown": 25724,
+        "QCO": 8100,
+        "Electrical Breakdown": 5283
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": {
+    "cost_savings_bdt": 242361,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 1,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 1
+     },
+     "overall": {
+      "cards": 258,
+      "completed": 118,
+      "rejected": 133,
+      "ongoing": 5
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 12,
+      "pass": 5,
+      "fail": 1,
+      "pass_pct": 83.3,
+      "dated": 12
+     },
+     "overall": {
+      "tests": 1964,
+      "pass": 1706,
+      "fail": 190,
+      "pass_pct": 90.0,
+      "dated": 12
+     }
+    }
+   },
+   "five_s": {
+    "periods": {
+     "yesterday": {
+      "audits": 2,
+      "avg_score": 62.5,
+      "last_audit": "2026-12-28"
+     },
+     "mtd": {
+      "audits": 61,
+      "avg_score": 71.2,
+      "last_audit": "2026-12-28"
+     },
+     "overall": {
+      "audits": 607,
+      "avg_score": 68.0,
+      "last_audit": "2026-12-29"
+     }
+    }
+   },
+   "standardization": {
+    "periods": {
+     "yesterday": {
+      "topics": 0,
+      "avg_score": null,
+      "last_training": null
+     },
+     "mtd": {
+      "topics": 0,
+      "avg_score": null,
+      "last_training": null
+     },
+     "overall": {
+      "topics": 1,
+      "avg_score": 7.5,
+      "last_training": "2026-11-24"
+     }
+    }
+   }
+  },
+  "ARMCL": {
+   "oee": [
+    {
+     "name": "ARMCL-01",
+     "periods": {
+      "yesterday": {
+       "entries": 4,
+       "oee": 27.9,
+       "performance": 106.8,
+       "npt_pct": 74.5,
+       "npt_min": 2144,
+       "production": 743.6,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 2144
+       }
+      },
+      "mtd": {
+       "entries": 112,
+       "oee": 23.7,
+       "performance": 111.6,
+       "npt_pct": 70.5,
+       "npt_min": 56810,
+       "production": 17710.6,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 56552,
+        "In-Process Setup": 258
+       }
+      },
+      "overall": {
+       "entries": 4777,
+       "oee": 16.2,
+       "performance": 72.8,
+       "npt_pct": 75.9,
+       "npt_min": 2512298,
+       "production": 633043.3,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 2439937,
+        "Others": 24378,
+        "Electrical Breakdown": 23590,
+        "In-Process Setup": 21840,
+        "Mechanical Breakdown": 2329,
+        "Raw Material Shortage": 282,
+        "QCO": 174,
+        "Utility (Electricity)": 125,
+        "Utility (Gas)": 17
+       }
+      }
+     }
+    },
+    {
+     "name": "ARMCL-02",
+     "periods": {
+      "yesterday": {
+       "entries": 2,
+       "oee": 15.6,
+       "performance": 616.7,
+       "npt_pct": 97.5,
+       "npt_min": 1403,
+       "production": 18.3,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 1403
+       }
+      },
+      "mtd": {
+       "entries": 56,
+       "oee": 19.5,
+       "performance": 594.3,
+       "npt_pct": 96.7,
+       "npt_min": 38971,
+       "production": 637.2,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 38866,
+        "In-Process Setup": 105
+       }
+      },
+      "overall": {
+       "entries": 4628,
+       "oee": 15.2,
+       "performance": 235.5,
+       "npt_pct": 40.2,
+       "npt_min": 2950084,
+       "production": 95926.5,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 1274563,
+        "Others": 46776,
+        "In-Process Setup": 6640,
+        "Warehouse Block": 2721,
+        "Electrical Breakdown": 2100,
+        "Mechanical Breakdown": 945,
+        "Raw Material Shortage": 900
+       }
+      }
+     }
+    },
+    {
+     "name": "ARMCL-03",
+     "periods": {
+      "yesterday": {
+       "entries": 0,
+       "oee": null,
+       "performance": null,
+       "npt_pct": null,
+       "npt_min": 0,
+       "production": 0.0,
+       "unit": "CUM",
+       "reasons": {}
+      },
+      "mtd": {
+       "entries": 18,
+       "oee": 45.4,
+       "performance": 387.6,
+       "npt_pct": 88.3,
+       "npt_min": 11392,
+       "production": 2305.4,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 11232,
+        "In-Process Setup": 160
+       }
+      },
+      "overall": {
+       "entries": 686,
+       "oee": 43.1,
+       "performance": 389.2,
+       "npt_pct": 88.0,
+       "npt_min": 381130,
+       "production": 71859.6,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 371330,
+        "In-Process Setup": 7051,
+        "Electrical Breakdown": 1789,
+        "Mechanical Breakdown": 790,
+        "Logistic Capacity Shortage": 110,
+        "Raw Material Shortage": 40,
+        "Others": 20
+       }
+      }
+     }
+    },
+    {
+     "name": "ARMCL-04",
+     "periods": {
+      "yesterday": {
+       "entries": 2,
+       "oee": 7.4,
+       "performance": 533.6,
+       "npt_pct": 98.6,
+       "npt_min": 1420,
+       "production": 29.0,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 1410,
+        "In-Process Setup": 10
+       }
+      },
+      "mtd": {
+       "entries": 56,
+       "oee": 49.4,
+       "performance": 583.9,
+       "npt_pct": 91.6,
+       "npt_min": 36505,
+       "production": 5399.5,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 35904,
+        "In-Process Setup": 461,
+        "Logistic Capacity Shortage": 140
+       }
+      },
+      "overall": {
+       "entries": 2220,
+       "oee": 31.8,
+       "performance": 572.1,
+       "npt_pct": 94.0,
+       "npt_min": 1394713,
+       "production": 125345.3,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 1380356,
+        "In-Process Setup": 10038,
+        "Logistic Capacity Shortage": 1759,
+        "Mechanical Breakdown": 1696,
+        "Raw Material Shortage": 753,
+        "QCO": 58,
+        "Electrical Breakdown": 55
+       }
+      }
+     }
+    },
+    {
+     "name": "ARMCL-05 (CSI)",
+     "periods": {
+      "yesterday": {
+       "entries": 1,
+       "oee": 0.0,
+       "performance": null,
+       "npt_pct": 100.0,
+       "npt_min": 720,
+       "production": 0.0,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 720
+       }
+      },
+      "mtd": {
+       "entries": 28,
+       "oee": 19.8,
+       "performance": 210.2,
+       "npt_pct": 103.6,
+       "npt_min": 20881,
+       "production": 664.1,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 18721,
+        "Utility (Gas)": 720,
+        "Logistic Capacity Shortage": 720,
+        "QCO": 720
+       }
+      },
+      "overall": {
+       "entries": 676,
+       "oee": 51.9,
+       "performance": 252.4,
+       "npt_pct": 333.7,
+       "npt_min": 390440,
+       "production": 42584.3,
+       "unit": "CUM",
+       "reasons": {
+        "Unavailable Order": 387522,
+        "In-Process Setup": 741,
+        "Utility (Gas)": 720,
+        "Logistic Capacity Shortage": 720,
+        "QCO": 720,
+        "Electrical Breakdown": 12,
+        "Raw Material Shortage": 5
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": null,
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "overall": {
+      "tests": 110,
+      "pass": 88,
+      "fail": 22,
+      "pass_pct": 80.0,
+      "dated": 0
+     }
+    }
+   },
+   "five_s": null,
+   "standardization": null
+  },
+  "FAL": {
+   "oee": [
+    {
+     "name": "FAL Hulling",
+     "periods": {
+      "yesterday": {
+       "entries": 6,
+       "oee": 23.5,
+       "performance": 94.2,
+       "npt_pct": 59.7,
+       "npt_min": 878,
+       "production": 54.0,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 448,
+        "Electrical Breakdown": 430
+       }
+      },
+      "mtd": {
+       "entries": 165,
+       "oee": 34.8,
+       "performance": 91.4,
+       "npt_pct": 44.9,
+       "npt_min": 18537,
+       "production": 1686.2,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 17206,
+        "Electrical Breakdown": 995,
+        "Mechanical Breakdown": 281,
+        "Utility (Electricity)": 55
+       }
+      },
+      "overall": {
+       "entries": 3891,
+       "oee": 17.9,
+       "performance": 38.3,
+       "npt_pct": 47.9,
+       "npt_min": 714926,
+       "production": 24786.6,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 696962,
+        "Mechanical Breakdown": 7660,
+        "Utility (Electricity)": 6362,
+        "Electrical Breakdown": 3839,
+        "In-Process Setup": 130
+       }
+      }
+     }
+    },
+    {
+     "name": "FAL Sorting",
+     "periods": {
+      "yesterday": {
+       "entries": 6,
+       "oee": 10.0,
+       "performance": 13.7,
+       "npt_pct": 77.8,
+       "npt_min": 1135,
+       "production": 20.1,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 655,
+        "Electrical Breakdown": 480
+       }
+      },
+      "mtd": {
+       "entries": 165,
+       "oee": 31.7,
+       "performance": 40.0,
+       "npt_pct": 49.4,
+       "npt_min": 23613,
+       "production": 1086.1,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 22325,
+        "Electrical Breakdown": 798,
+        "Mechanical Breakdown": 435,
+        "Utility (Electricity)": 55
+       }
+      },
+      "overall": {
+       "entries": 3902,
+       "oee": 20.0,
+       "performance": 25.2,
+       "npt_pct": 46.5,
+       "npt_min": 726871,
+       "production": 17288.9,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 705331,
+        "Utility (Electricity)": 7514,
+        "Mechanical Breakdown": 7087,
+        "Electrical Breakdown": 4679,
+        "In-Process Setup": 100,
+        "Manpower Shortage": 10
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": {
+    "cost_savings_bdt": 321317,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "overall": {
+      "cards": 103,
+      "completed": 68,
+      "rejected": 33,
+      "ongoing": 2
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "overall": {
+      "tests": 146,
+      "pass": 92,
+      "fail": 28,
+      "pass_pct": 76.7,
+      "dated": 0
+     }
+    }
+   },
+   "five_s": {
+    "periods": {
+     "yesterday": {
+      "audits": 0,
+      "avg_score": null,
+      "last_audit": null
+     },
+     "mtd": {
+      "audits": 28,
+      "avg_score": 68.1,
+      "last_audit": "2026-12-27"
+     },
+     "overall": {
+      "audits": 1152,
+      "avg_score": 36.2,
+      "last_audit": "2026-12-29"
+     }
+    }
+   },
+   "standardization": null
+  },
+  "HRML": {
+   "oee": [
+    {
+     "name": "HRML Hulling",
+     "periods": {
+      "yesterday": {
+       "entries": 9,
+       "oee": 32.2,
+       "performance": 101.5,
+       "npt_pct": 65.8,
+       "npt_min": 2843,
+       "production": 271.0,
+       "unit": "MT",
+       "reasons": {
+        "Others": 1230,
+        "Unavailable Order": 1080,
+        "QCO": 300,
+        "In-Process Setup": 233
+       }
+      },
+      "mtd": {
+       "entries": 252,
+       "oee": 33.5,
+       "performance": 97.3,
+       "npt_pct": 62.7,
+       "npt_min": 73117,
+       "production": 7181.8,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 30220,
+        "In-Process Setup": 17290,
+        "Others": 15997,
+        "Utility (Electricity)": 2710,
+        "Mechanical Breakdown": 2460,
+        "QCO": 2370,
+        "Manpower Shortage": 1710,
+        "Electrical Breakdown": 360
+       }
+      },
+      "overall": {
+       "entries": 6643,
+       "oee": 26.2,
+       "performance": 91.6,
+       "npt_pct": 68.2,
+       "npt_min": 2093154,
+       "production": 150581.6,
+       "unit": "MT",
+       "reasons": {
+        "Others": 900272,
+        "Unavailable Order": 726579,
+        "In-Process Setup": 189242,
+        "Manpower Shortage": 143058,
+        "Utility (Electricity)": 49916,
+        "Raw Material Shortage": 27067,
+        "Mechanical Breakdown": 25930,
+        "Electrical Breakdown": 21310,
+        "QCO": 9030,
+        "Warehouse Block": 750
+       }
+      }
+     }
+    },
+    {
+     "name": "HRML Sorting",
+     "periods": {
+      "yesterday": {
+       "entries": 9,
+       "oee": 29.7,
+       "performance": 52.4,
+       "npt_pct": 41.0,
+       "npt_min": 1770,
+       "production": 129.6,
+       "unit": "MT",
+       "reasons": {
+        "Unavailable Order": 960,
+        "In-Process Setup": 390,
+        "QCO": 240,
+        "Others": 180
+       }
+      },
+      "mtd": {
+       "entries": 252,
+       "oee": 37.9,
+       "performance": 64.9,
+       "npt_pct": 35.1,
+       "npt_min": 42496,
+       "production": 4211.2,
+       "unit": "MT",
+       "reasons": {
+        "Others": 11864,
+        "In-Process Setup": 10115,
+        "Manpower Shortage": 8090,
+        "Unavailable Order": 6900,
+        "QCO": 2930,
+        "Utility (Electricity)": 1915,
+        "Mechanical Breakdown": 680
+       }
+      },
+      "overall": {
+       "entries": 6632,
+       "oee": 32.0,
+       "performance": 69.3,
+       "npt_pct": 51.2,
+       "npt_min": 1541216,
+       "production": 111105.6,
+       "unit": "MT",
+       "reasons": {
+        "Others": 492661,
+        "Unavailable Order": 424075,
+        "Manpower Shortage": 331940,
+        "In-Process Setup": 167537,
+        "Utility (Electricity)": 49824,
+        "Electrical Breakdown": 28820,
+        "QCO": 18144,
+        "Mechanical Breakdown": 17425,
+        "Raw Material Shortage": 10788
+       }
+      }
+     }
+    }
+   ],
+   "kaizen": null,
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "overall": {
+      "tests": 660,
+      "pass": 589,
+      "fail": 71,
+      "pass_pct": 89.2,
+      "dated": 0
+     }
+    }
+   },
+   "five_s": null,
+   "standardization": null
+  },
+  "KRAL": {
+   "oee": null,
+   "kaizen": null,
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "overall": {
+      "tests": 692,
+      "pass": 634,
+      "fail": 58,
+      "pass_pct": 91.6,
+      "dated": 0
+     }
+    }
+   },
+   "five_s": null,
+   "standardization": null
+  },
+  "MRML": {
+   "oee": null,
+   "kaizen": {
+    "cost_savings_bdt": 112312,
+    "periods": {
+     "yesterday": {
+      "cards": 0,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 0
+     },
+     "mtd": {
+      "cards": 3,
+      "completed": 0,
+      "rejected": 0,
+      "ongoing": 3
+     },
+     "overall": {
+      "cards": 181,
+      "completed": 127,
+      "rejected": 46,
+      "ongoing": 8
+     }
+    }
+   },
+   "qcp": {
+    "periods": {
+     "yesterday": {
+      "tests": 0,
+      "pass": 0,
+      "fail": 0,
+      "pass_pct": null,
+      "dated": 0
+     },
+     "mtd": {
+      "tests": 20,
+      "pass": 14,
+      "fail": 0,
+      "pass_pct": 100.0,
+      "dated": 20
+     },
+     "overall": {
+      "tests": 743,
+      "pass": 607,
+      "fail": 70,
+      "pass_pct": 89.7,
+      "dated": 20
+     }
+    }
+   },
+   "five_s": {
+    "periods": {
+     "yesterday": {
+      "audits": 2,
+      "avg_score": 75.0,
+      "last_audit": "2026-12-28"
+     },
+     "mtd": {
+      "audits": 48,
+      "avg_score": 64.2,
+      "last_audit": "2026-12-28"
+     },
+     "overall": {
+      "audits": 1328,
+      "avg_score": 70.6,
+      "last_audit": "2026-12-29"
+     }
+    }
+   },
+   "standardization": null
+  }
+ },
+ "notes": [
+  "QCP: most rows have no audit_date; Yesterday/MTD count dated rows only, Overall counts all rows.",
+  "Kaizen period is by card Created Date; cost savings is the source Dashboard total (all time, unfiltered).",
+  "Kaizen Business Unit \"AEL\" is shown under AEL (Flour).",
+  "ARMCL OEE is Transport Based OEE as recorded in the sheets.",
+  "ALEL OEE is calculated from entry rows (sheet summary not used).",
+  "Standardization topics without a training date count in Overall only."
+ ]
+}
