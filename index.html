@@ -59,6 +59,7 @@ const D = DASHBOARD_DATA;
 let sbu = D.sbus.includes('ACCL') ? 'ACCL' : D.sbus[0];
 let period = 'yesterday';
 const sel = document.getElementById('sbu');
+const allOpt=document.createElement('option'); allOpt.value='__ALL__'; allOpt.textContent='All SBU'; sel.appendChild(allOpt);
 D.sbus.forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = s; sel.appendChild(o); });
 sel.value = sbu;
 document.getElementById('meta').textContent =
@@ -89,11 +90,40 @@ function oeeRow(name, p, cls) {
 function section(title, inner) { return `<section><h2>${title}</h2>${inner}</section>`; }
 function kpi(label, value) { return `<div class="kpi"><div class="v">${value}</div><div class="l">${label}</div></div>`; }
 
+
+function renderAll() {
+  let html = '';
+  let rows = '';
+  D.sbus.forEach(sb => {
+    const m = D.modules[sb] || {};
+    (m.oee || []).forEach(sec => {
+      rows += oeeRow(sb + ' — ' + sec.name, sec.periods[period]);
+      (sec.subsections || []).forEach(sub => rows += oeeRow('↳ ' + sb + ' — ' + sub.name, sub.periods[period], 'sub'));
+    });
+  });
+  html += section('OEE — All SBU', rows ? `<table><tr><th>SBU — Section</th><th class="num">OEE</th><th class="num">Performance</th><th class="num">Production</th><th class="num">NPT</th><th class="num">Entries</th><th>NPT reasons</th></tr>${rows}</table>` : '<p class="nodata">No data</p>');
+  rows = D.sbus.map(sb => { const f = (D.modules[sb]||{}).five_s?.periods[period];
+    return `<tr><td>${esc(sb)}</td><td class="num">${f&&f.audits?fmt0(f.audits):'—'}</td><td class="num">${f&&f.audits?fmt(f.avg_score):'—'}</td><td>${f&&f.last_audit?f.last_audit:'—'}</td></tr>`; }).join('');
+  html += section('5S Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Audits</th><th class="num">Average score</th><th>Last audit</th></tr>${rows}</table>`);
+  rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
+    return `<tr><td>${esc(sb)}</td><td class="num">${q&&q.tests?fmt0(q.tests):'—'}</td><td class="num">${q&&q.tests?fmt0(q.pass):'—'}</td><td class="num">${q&&q.tests?fmt0(q.fail):'—'}</td><td class="num">${q&&q.tests?fmt(q.pass_pct)+'%':'—'}</td></tr>`; }).join('');
+  html += section('QCP Audit — All SBU', `<table><tr><th>SBU</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th></tr>${rows}</table><p class="notes">Most QCP rows have no audit date: Yesterday / Date to Month count dated rows only; Overall counts all rows.</p>`);
+  rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
+    return `<tr><td>${esc(sb)}</td><td class="num">${k?fmt0(k.cards):'—'}</td><td class="num">${k?fmt0(k.completed):'—'}</td><td class="num">${k?fmt0(k.rejected):'—'}</td><td class="num">${k?fmt0(k.ongoing):'—'}</td><td class="num">${m.kaizen?'৳'+fmt0(m.kaizen.cost_savings_bdt):'—'}</td></tr>`; }).join('');
+  html += section('Kaizen — All SBU', `<table><tr><th>SBU</th><th class="num">Cards</th><th class="num">Completed</th><th class="num">Rejected</th><th class="num">Ongoing / other</th><th class="num">Cost savings (all time)</th></tr>${rows}</table>`);
+  rows = D.sbus.map(sb => { const t=(D.modules[sb]||{}).standardization?.periods[period];
+    return `<tr><td>${esc(sb)}</td><td class="num">${t&&t.topics?fmt0(t.topics):'—'}</td><td class="num">${t&&t.topics?fmt(t.avg_score):'—'}</td><td>${t&&t.last_training?t.last_training:'—'}</td></tr>`; }).join('');
+  html += section('Standardization Index — All SBU', `<table><tr><th>SBU</th><th class="num">Topics entered</th><th class="num">Average score</th><th>Last training</th></tr>${rows}</table>`);
+  html += `<section><h2>Notes</h2><ul class="notes">${D.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></section>`;
+  document.getElementById('main').innerHTML = html;
+}
+
 function render() {
   document.querySelectorAll('#periods button').forEach(b => b.classList.toggle('active', b.dataset.p === period));
   document.getElementById('periodLabel').textContent =
     period === 'yesterday' ? D.yesterday :
     period === 'mtd' ? D.mtd_range[0] + ' → ' + D.mtd_range[1] : 'Full data (all records)';
+  if (sbu === '__ALL__') { renderAll(); return; }
   const m = D.modules[sbu] || {};
   let html = '';
 
