@@ -346,8 +346,51 @@ def build_std():
                 'last_training': max(dates).isoformat() if dates else None}
     return out
 
+AGENDA_SHEET_ID = '1k_-gWo_C8xjT1YYPPxrqnTalRUde9zlpVPzxnFnigAI'
+
+def build_agenda():
+    """Agenda entries from the Morning Meeting Dashboard sheet Agenda tab.
+    Members get the agenda link by daily mail (except Friday) and write
+    rows there; a Google Form can also feed the same tab, or its responses
+    sheet can be linked in Config (row whose source mentions form/agenda).
+    Chat submissions are entered into the Agenda tab by Jawad/kitkat."""
+    rows = fetch(AGENDA_SHEET_ID, 'Agenda', 'A1:G2000')
+    entries = []
+    for r in rows[1:]:
+        r = list(r) + [''] * (7 - len(r))
+        if not any(str(c).strip() for c in r):
+            continue
+        entries.append({
+            'meeting_date': str(r[0]).strip(), 'meeting_topic': str(r[1]).strip(),
+            'member': str(r[2]).strip(), 'sbu': str(r[3]).strip(),
+            'agenda_topic': str(r[4]).strip(), 'details': str(r[5]).strip(),
+            'submitted_at': str(r[6]).strip(), 'source': 'Agenda tab'})
+    # Optional Google Form responses sheet linked from Config tab
+    for r in fetch(AGENDA_SHEET_ID, 'Config', 'A1:B50')[1:]:
+        if len(r) < 2:
+            continue
+        name, link = str(r[0]).lower(), str(r[1]).strip()
+        if ('form' in name or 'agenda' in name) and 'spreadsheets/d/' in link:
+            fid = link.split('spreadsheets/d/')[1].split('/')[0]
+            meta_rows = fetch(fid, 'Form Responses 1', 'A1:Z2000') or fetch(fid, 'Sheet1', 'A1:Z2000')
+            for r in meta_rows[1:]:
+                r = list(r) + [''] * (7 - len(r))
+                if not any(str(c).strip() for c in r):
+                    continue
+                # Expected form order: Timestamp, Meeting date, Meeting topic,
+                # Member name, SBU, Agenda topic, Details
+                entries.append({
+                    'meeting_date': str(r[1]).strip(), 'meeting_topic': str(r[2]).strip(),
+                    'member': str(r[3]).strip(), 'sbu': str(r[4]).strip(),
+                    'agenda_topic': str(r[5]).strip(), 'details': str(r[6]).strip(),
+                    'submitted_at': str(r[0]).strip(), 'source': 'Google Form'})
+    print(f'Agenda entries: {len(entries)}')
+    return entries
+
+
 def main():
     oee, kaizen, qcp, five_s, std = build_oee(), build_kaizen(), build_qcp(), build_5s(), build_std()
+    agenda = build_agenda()
     sbus = sorted(set(oee) | set(kaizen) | set(qcp) | set(five_s) | set(std) | {'AEFML'})
     data = {
         'generated_at': datetime.now(ZoneInfo('Asia/Dhaka')).isoformat(timespec='seconds'),
@@ -356,6 +399,7 @@ def main():
         'sbus': sbus,
         'modules': {bu: {'oee': oee.get(bu), 'kaizen': kaizen.get(bu), 'qcp': qcp.get(bu),
                          'five_s': five_s.get(bu), 'standardization': std.get(bu)} for bu in sbus},
+        'agenda': agenda,
         'notes': [
             'QCP: most rows have no audit_date; Yesterday/MTD count dated rows only, Overall counts all rows.',
             'Kaizen period is by card Created Date; cost savings is the source Dashboard total (all time, unfiltered).',
@@ -363,6 +407,7 @@ def main():
             'ARMCL OEE is Transport Based OEE as recorded in the sheets.',
             'ALEL OEE is calculated from entry rows (sheet summary not used).',
             'Standardization topics without a training date count in Overall only.',
+            'Agenda: members submit via the daily mail link (Agenda tab) or Google Form; entries appear here after data refresh.',
         ],
     }
     # Compact output: smaller download / faster Pages deploy. data.js stays

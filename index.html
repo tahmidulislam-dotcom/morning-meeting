@@ -63,6 +63,7 @@
     <button data-p="yesterday">Yesterday</button>
     <button data-p="mtd">Date to Month</button>
     <button data-p="overall">Overall</button>
+    <button data-p="agenda">Agenda</button>
   </div>
   <span id="periodLabel" style="color:var(--muted);font-size:13px"></span>
   <input type="search" id="search" placeholder="Search SBU / section / place / machine…" aria-label="Search rows">
@@ -96,7 +97,8 @@ let sbu = '__ALL__', period = 'yesterday';
   const s = h.get('sbu'), p = h.get('period');
   if (s === 'ALL' || s === '__ALL__') sbu = '__ALL__';
   else if (s && D.sbus.includes(s)) sbu = s;
-  if (['yesterday','mtd','overall'].includes(p)) period = p;
+  if (['yesterday','mtd','overall','agenda'].includes(p)) period = p;
+  if (location.hash === '#agenda') period = 'agenda';
 })();
 function writeHash() {
   const h = '#sbu=' + encodeURIComponent(sbu === '__ALL__' ? 'ALL' : sbu) + '&period=' + period;
@@ -249,12 +251,31 @@ function renderAll() {
   setMain(html);
 }
 
+
+function renderAgenda() {
+  const items = (D.agenda || []).slice();
+  const today = dhakaTodayISO();
+  const parseD = v => { const m = String(v||'').match(/(\d{4})-(\d{2})-(\d{2})/); return m ? m[0] : (String(v||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/) ? (()=>{const x=String(v).match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/); return x[3]+'-'+x[1].padStart(2,'0')+'-'+x[2].padStart(2,'0');})() : ''); };
+  items.forEach(it => it._d = parseD(it.meeting_date));
+  const upcoming = items.filter(it => !it._d || it._d >= today).sort((a,b) => (a._d||'9999').localeCompare(b._d||'9999'));
+  const past = items.filter(it => it._d && it._d < today).sort((a,b) => b._d.localeCompare(a._d));
+  const table = list => `<table><tr><th>Meeting date</th><th>Meeting topic</th><th>Member</th><th>SBU</th><th>Agenda topic</th><th>Details</th></tr>` +
+    list.map(it => `<tr><td>${esc(it.meeting_date||'—')}</td><td>${esc(it.meeting_topic||'—')}</td><td>${esc(it.member||'—')}</td><td>${esc(it.sbu||'—')}</td><td><b>${esc(it.agenda_topic||'—')}</b></td><td>${esc(it.details||'—')}</td></tr>`).join('') + `</table>`;
+  let html = section('Agenda — Upcoming meetings', upcoming.length ? table(upcoming) :
+    '<p class="nodata">No agenda submitted yet. Members receive the agenda link by mail every day except Friday and submit their agenda topic for the next meeting via the form/sheet link in that mail; submitted topics will appear here.</p>');
+  if (past.length) html += section('Agenda — Past meetings', table(past));
+  html += `<section><h2>Notes</h2><ul class="notes">${D.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></section>`;
+  document.getElementById('main').innerHTML = html;
+}
+
 function render() {
   writeHash();
   document.querySelectorAll('#periods button').forEach(b => b.classList.toggle('active', b.dataset.p === period));
   document.getElementById('periodLabel').textContent =
     period === 'yesterday' ? D.yesterday :
-    period === 'mtd' ? D.mtd_range[0] + ' → ' + D.mtd_range[1] : 'Full data (all records)';
+    period === 'mtd' ? D.mtd_range[0] + ' → ' + D.mtd_range[1] :
+    period === 'agenda' ? 'Agenda submitted by members' : 'Full data (all records)';
+  if (period === 'agenda') { renderAgenda(); applySearch(); return; }
   if (sbu === '__ALL__') { renderAll(); return; }
   const m = D.modules[sbu] || {};
   let html = '';
