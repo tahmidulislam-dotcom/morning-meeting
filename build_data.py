@@ -365,10 +365,13 @@ def main():
             'Standardization topics without a training date count in Overall only.',
         ],
     }
-    with open('data.json', 'w') as f:
-        json.dump(data, f, indent=1)
-    with open('data.js', 'w') as f:
-        f.write('const DASHBOARD_DATA = ' + json.dumps(data) + ';\n')
+    # Compact output: smaller download / faster Pages deploy. data.js stays
+    # a plain script so index.html also works from file:// (no fetch/CORS).
+    payload = json.dumps(data, separators=(',', ':'), ensure_ascii=False)
+    with open('data.json', 'w', encoding='utf-8') as f:
+        f.write(payload + '\n')
+    with open('data.js', 'w', encoding='utf-8') as f:
+        f.write('const DASHBOARD_DATA = ' + payload + ';\n')
     print('SBUs:', sbus)
     print('Wrote data.json and data.js')
 

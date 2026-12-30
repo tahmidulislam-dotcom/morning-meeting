@@ -1,17 +1,37 @@
 # Morning Meeting Dashboard (SBU view)
 
-Static dashboard for Jawad's morning meeting. Pick an SBU from the dropdown
-(e.g. ACCL — its OEE splits into VRM-1 and VRM-2) and a period:
-**Yesterday**, **Date to Month** (month-to-date), or **Overall** (full data).
-Each view shows OEE (per section, with NPT reason breakdown), 5S audit, QCP,
-Kaizen, and Standardization Index for that SBU. Missing modules show "No data".
+Live: https://tahmidulislam-dotcom.github.io/morning-meeting/
+
+Static dashboard for Jawad's morning meeting. It opens on **All SBU +
+Yesterday** (the morning-meeting view): OEE per section with NPT reason
+breakdown, and 5S / QCP / Kaizen shown as green **Present** / red **Absent**
+pills. Pick a single SBU from the dropdown (e.g. ACCL — its OEE splits into
+VRM-1 and VRM-2) for detail: 5S audit places, QCP section/machine and
+test-parameter detail. Periods: **Yesterday**, **Date to Month**
+(month-to-date), **Overall** (full data; full tables instead of pills).
+Missing modules show "No data".
+
+Features:
+- Header shows today's meeting topic (Sun Kaizen, Mon 5S, Tue QCP, Wed OEE,
+  Thu Project; Fri/Sat = no meeting), data generated time, and Yesterday date.
+- **Stale-data warning banner** if the snapshot's Yesterday is not actually
+  yesterday (Asia/Dhaka) — refresh before trusting it.
+- All-SBU summary strip: OEE sections with entry vs no entry, average OEE of
+  entered sections, and 5S/QCP/Kaizen Present counts for the selected period.
+- Search box filters table rows by SBU / section / audit place / machine.
+- Shareable links: the view is kept in the URL hash, e.g.
+  `#sbu=APFIL&period=mtd` or `#sbu=ALL&period=yesterday`.
+- Mobile-friendly (tables scroll horizontally), Print button + print layout,
+  collapsible Notes. Vanilla HTML/CSS/JS, no CDN, works offline / from
+  `file://`.
 
 ## Files
 
-- `index.html` — the dashboard (vanilla HTML/CSS/JS, no CDN, works offline)
+- `index.html` — the dashboard
 - `data.js` — data embedded as a JS constant (so `index.html` also works from `file://`)
-- `data.json` — same data as JSON
+- `data.json` — same data as compact JSON
 - `build_data.py` — regenerates `data.json` + `data.js` from the source Google Sheets
+- `.nojekyll` — tells GitHub Pages to serve files as-is (faster deploy)
 
 ## Refresh the data
 
@@ -26,6 +46,8 @@ python3 build_data.py
 Periods are computed from the run date (Asia/Dhaka): Yesterday = previous day,
 Date to Month = 1st of the month to yesterday, Overall = all records.
 A full run takes ~2–3 minutes (the APFIL Loom sheets are large).
+If it prints a `WARN` about a column shift or implausible values, check the
+source sheet before publishing.
 
 Sources: per-section OEE sheets (same config as `~/workspace/oee/compute_oee.py`,
 including the column-shift header guard and ALEL calculated from entry rows),
@@ -36,16 +58,16 @@ Kaizen ALL SBU (`Master_Kaizen_Data` + `Dashboard` savings), QCP Audit ALL SBU
 Caveats are listed in the dashboard's Notes section (e.g. most QCP rows are
 undated, so Yesterday/Date-to-Month QCP counts dated rows only).
 
-## Publish on GitHub Pages
+## Publish / update on GitHub Pages
 
-1. Create a GitHub repository (e.g. `morning-meeting-dashboard`).
-2. Push `index.html`, `data.js`, `data.json`, `build_data.py`, `README.md`.
-3. In the repo: **Settings → Pages → Source: Deploy from a branch → `main` / (root)**.
-4. The site appears at `https://<username>.github.io/morning-meeting-dashboard/`.
+Repo: `tahmidulislam-dotcom/morning-meeting`, branch `main`, Pages source
+**Deploy from a branch → `main` / (root)**.
 
-To update the published data: rerun `build_data.py`, then commit and push the
-changed `data.js` / `data.json`.
+To update: rerun `build_data.py`, then push `index.html`, `data.js`,
+`data.json`, `build_data.py`, `README.md`, `.nojekyll` (via Muse's GitHub
+connector snapshot push). Pages usually redeploys within a minute or two;
+if the old data still shows, hard-refresh (Ctrl/Cmd+Shift+R) — browsers may
+cache `data.js`.
 
-Note: GitHub Pages sites are public by default — anyone with the link can see
-the SBU data. Use a private repo with GitHub Pages access control (paid plans)
-or another host if the data must stay internal.
+⚠ This repo and Pages site are **public** — anyone with the link can see the
+SBU data. Do not add secrets, credentials, or more sensitive data types.

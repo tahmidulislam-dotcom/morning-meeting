@@ -9,10 +9,14 @@
   *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
   header{background:#0d2b3e;color:#fff;padding:20px 24px}
   header h1{margin:0 0 4px;font-size:22px} header p{margin:0;color:#bcd0dd;font-size:13px}
+  header .topic{margin-top:10px;display:inline-block;background:#14532d;color:#fff;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700}
+  .stale{background:#fef3c7;color:#92400e;border-bottom:2px solid #f59e0b;padding:12px 24px;font-size:14px;font-weight:600}
   .controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:16px 24px;background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
   label{font-size:13px;font-weight:600;color:var(--muted)}
-  select{font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
-  .periods{display:flex;gap:6px}
+  select,input[type=search]{font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  input[type=search]{min-width:200px;flex:1 1 200px;max-width:340px}
+  .btn{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;font-size:14px}
+  .periods{display:flex;gap:6px;flex-wrap:wrap}
   .periods button{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font-size:14px}
   .periods button.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
   main{padding:20px 24px;max-width:1200px;margin:0 auto}
@@ -20,13 +24,15 @@
   section h2{margin:0 0 12px;font-size:17px}
   section h3{margin:16px 0 8px;font-size:14px;color:var(--muted)}
   .nodata{color:var(--muted);font-style:italic}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
   table{width:100%;border-collapse:collapse;font-size:14px}
   th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
   td.num,th.num{text-align:right}
   .kpis{display:flex;flex-wrap:wrap;gap:12px}
-  .kpi{background:var(--accent2);border-radius:10px;padding:12px 16px;min-width:140px}
+  .kpi{background:var(--accent2);border-radius:10px;padding:12px 16px;min-width:140px;flex:1 1 140px}
   .kpi .v{font-size:22px;font-weight:700}.kpi .l{font-size:12px;color:var(--muted)}
+  .summary .kpi{background:#eef4fb}
   .bar{height:8px;background:#e8edf2;border-radius:4px;min-width:90px;margin-top:4px}
   .bar i{display:block;height:8px;border-radius:4px;background:var(--accent)}
   .bar.low i{background:var(--warn)}.bar.mid i{background:var(--amber)}
@@ -35,14 +41,21 @@
   .hot{color:var(--warn);font-weight:700}
   .notes{font-size:12px;color:var(--muted)}
   .sub{font-weight:600}
-  @media(max-width:700px){main{padding:12px}.controls{padding:12px}table{font-size:12px}th,td{padding:6px}}
+  .pill{display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;color:#fff;white-space:nowrap}
+  .pill-on{background:#0b6e4f}.pill-off{background:#b42318}
+  details summary{cursor:pointer;font-weight:700;font-size:17px}
+  .hidden-row{display:none}
+  @media(max-width:700px){main{padding:12px}.controls{padding:12px}header{padding:16px}table{font-size:12px;min-width:560px}th,td{padding:6px}.kpi{min-width:120px}}
+  @media print{.controls,.stale{display:none!important}body{background:#fff}main{max-width:none;padding:0}section{break-inside:avoid;border:none}header{background:#fff;color:#000}header p{color:#333}}
 </style>
 </head>
 <body>
 <header>
   <h1>Morning Meeting Dashboard</h1>
   <p id="meta"></p>
+  <span class="topic" id="topic"></span>
 </header>
+<div class="stale" id="stale" hidden></div>
 <div class="controls">
   <label for="sbu">SBU</label>
   <select id="sbu"></select>
@@ -52,13 +65,44 @@
     <button data-p="overall">Overall</button>
   </div>
   <span id="periodLabel" style="color:var(--muted);font-size:13px"></span>
+  <input type="search" id="search" placeholder="Search SBU / section / place / machine…" aria-label="Search rows">
+  <button class="btn" id="clearSearch" type="button">Clear</button>
+  <button class="btn" id="printBtn" type="button">Print</button>
 </div>
 <main id="main"></main>
 <script src="data.js"></script>
 <script>
 const D = DASHBOARD_DATA;
-let sbu = D.sbus.includes('ACCL') ? 'ACCL' : D.sbus[0];
-let period = 'yesterday';
+
+// --- Asia/Dhaka dates, meeting topic, stale check ---
+function dhakaTodayISO() {
+  return new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Dhaka', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+}
+function addDaysISO(iso, n) {
+  const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+const TOPICS = {Sun:'Kaizen', Mon:'5S', Tue:'QCP', Wed:'OEE', Thu:'Project'};
+function meetingTopic() {
+  const wd = new Intl.DateTimeFormat('en-US', {timeZone:'Asia/Dhaka', weekday:'short'}).format(new Date());
+  if (TOPICS[wd]) return "Today's meeting topic: " + TOPICS[wd] + ' (' + wd + ')';
+  return 'No morning meeting today (' + wd + ') — next: Sunday Kaizen';
+}
+
+// --- State from URL hash (#sbu=APFIL&period=mtd ; sbu=ALL for All SBU) ---
+let sbu = '__ALL__', period = 'yesterday';
+(function readHash() {
+  const h = new URLSearchParams(location.hash.replace(/^#/, ''));
+  const s = h.get('sbu'), p = h.get('period');
+  if (s === 'ALL' || s === '__ALL__') sbu = '__ALL__';
+  else if (s && D.sbus.includes(s)) sbu = s;
+  if (['yesterday','mtd','overall'].includes(p)) period = p;
+})();
+function writeHash() {
+  const h = '#sbu=' + encodeURIComponent(sbu === '__ALL__' ? 'ALL' : sbu) + '&period=' + period;
+  if (location.hash !== h) history.replaceState(null, '', h);
+}
+
 const sel = document.getElementById('sbu');
 const allOpt=document.createElement('option'); allOpt.value='__ALL__'; allOpt.textContent='All SBU'; sel.appendChild(allOpt);
 D.sbus.forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = s; sel.appendChild(o); });
@@ -66,8 +110,23 @@ sel.value = sbu;
 document.getElementById('meta').textContent =
   'Data generated ' + D.generated_at.replace('T', ' ') + ' (Asia/Dhaka) · Yesterday = ' + D.yesterday +
   ' · Date to Month = ' + D.mtd_range[0] + ' to ' + D.mtd_range[1];
+document.getElementById('topic').textContent = meetingTopic();
+(function staleCheck() {
+  const actualYesterday = addDaysISO(dhakaTodayISO(), -1);
+  if (D.yesterday !== actualYesterday) {
+    const el = document.getElementById('stale');
+    el.hidden = false;
+    el.textContent = '⚠ Stale data: this snapshot shows Yesterday = ' + D.yesterday +
+      ', but yesterday was ' + actualYesterday + '. Data generated ' +
+      D.generated_at.replace('T', ' ') + ' (Asia/Dhaka). Please refresh before the meeting (hard-refresh: Ctrl/Cmd+Shift+R).';
+  }
+})();
 sel.onchange = () => { sbu = sel.value; render(); };
 document.querySelectorAll('#periods button').forEach(b => b.onclick = () => { period = b.dataset.p; render(); });
+document.getElementById('printBtn').onclick = () => window.print();
+const searchEl = document.getElementById('search');
+searchEl.addEventListener('input', applySearch);
+document.getElementById('clearSearch').onclick = () => { searchEl.value = ''; applySearch(); searchEl.focus(); };
 
 const fmt = (v, d=1) => v === null || v === undefined ? '—' :
   Number(v).toLocaleString('en-US', {minimumFractionDigits: d, maximumFractionDigits: d});
@@ -90,7 +149,57 @@ function oeeRow(name, p, cls) {
 
 function section(title, inner) { return `<section><h2>${title}</h2>${inner}</section>`; }
 function kpi(label, value) { return `<div class="kpi"><div class="v">${value}</div><div class="l">${label}</div></div>`; }
-
+function notesHtml() {
+  return `<section><details><summary>Notes</summary><ul class="notes">${D.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></details></section>`;
+}
+function setMain(html) {
+  document.getElementById('main').innerHTML =
+    summaryHtml() + html.replaceAll('<table>', '<div class="tablewrap"><table>').replaceAll('</table>', '</table></div>');
+  applySearch();
+}
+function applySearch() {
+  const q = searchEl.value.trim().toLowerCase();
+  document.querySelectorAll('#main section').forEach(sec => {
+    let anyVisible = false;
+    sec.querySelectorAll('table').forEach(tbl => {
+      const rows = tbl.querySelectorAll('tr');
+      rows.forEach((tr, i) => {
+        if (i === 0) return; // header
+        const show = !q || tr.textContent.toLowerCase().includes(q);
+        tr.classList.toggle('hidden-row', !show);
+        if (show) anyVisible = true;
+      });
+    });
+    // Hide table sections with no matching rows; keep KPI-only sections visible.
+    const hasTable = sec.querySelector('table');
+    sec.style.display = (!q || !hasTable || anyVisible) ? '' : 'none';
+  });
+}
+function summaryHtml() {
+  let sections = 0, entered = 0, oeeVals = [];
+  let p5 = 0, pq = 0, pk = 0;
+  D.sbus.forEach(sb => {
+    const m = D.modules[sb] || {};
+    (m.oee || []).forEach(sec => {
+      const p = sec.periods[period]; sections++;
+      if (p && p.entries > 0) { entered++; if (p.oee !== null && p.oee !== undefined) oeeVals.push(p.oee); }
+    });
+    if ((m.five_s?.periods[period]?.audits || 0) > 0) p5++;
+    if ((m.qcp?.periods[period]?.tests || 0) > 0) pq++;
+    if ((m.kaizen?.periods[period]?.cards || 0) > 0) pk++;
+  });
+  const avgOee = oeeVals.length ? oeeVals.reduce((a,b)=>a+b,0)/oeeVals.length : null;
+  const periodName = period === 'yesterday' ? 'Yesterday (' + D.yesterday + ')' :
+    period === 'mtd' ? 'Date to Month' : 'Overall';
+  return `<section class="summary"><h2>All SBU Summary — ${periodName}</h2><div class="kpis">` +
+    kpi('OEE sections with entry', entered + ' / ' + sections) +
+    kpi('OEE no entry', String(sections - entered)) +
+    kpi('Avg OEE (entered sections)', avgOee === null ? '—' : fmt(avgOee) + '%') +
+    kpi('5S Present', p5 + ' / ' + D.sbus.length + ' SBU') +
+    kpi('QCP Present', pq + ' / ' + D.sbus.length + ' SBU') +
+    kpi('Kaizen Present', pk + ' / ' + D.sbus.length + ' SBU') +
+    `</div></section>`;
+}
 
 function renderAll() {
   let html = '';
@@ -106,7 +215,7 @@ function renderAll() {
   if (period === 'yesterday') {
     rows = D.sbus.map(sb => { const f = (D.modules[sb]||{}).five_s?.periods[period];
       const present = f && f.audits > 0;
-      return `<tr><td>${esc(sb)}</td><td><span style="display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;color:#fff;background:${present?'#0b6e4f':'#b42318'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(f.audits):'—'}</td><td class="num">${present?fmt(f.avg_score):'—'}</td><td class="num">${present?fmt0(f.places_total):'—'}</td></tr>`; }).join('');
+      return `<tr><td>${esc(sb)}</td><td><span class="pill ${present?'pill-on':'pill-off'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(f.audits):'—'}</td><td class="num">${present?fmt(f.avg_score):'—'}</td><td class="num">${present?fmt0(f.places_total):'—'}</td></tr>`; }).join('');
     html += section('5S Audit — All SBU (Yesterday)', `<table><tr><th>SBU</th><th>Status</th><th class="num">Audits</th><th class="num">Average score</th><th class="num">Audit places</th></tr>${rows}</table>`);
   } else {
     rows = D.sbus.map(sb => { const f = (D.modules[sb]||{}).five_s?.periods[period];
@@ -116,7 +225,7 @@ function renderAll() {
   if (period === 'yesterday') {
     rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
       const present = q && q.tests > 0;
-      return `<tr><td>${esc(sb)}</td><td><span style="display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;color:#fff;background:${present?'#0b6e4f':'#b42318'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(q.tests):'—'}</td><td class="num">${present?fmt0(q.pass):'—'}</td><td class="num">${present?fmt0(q.fail):'—'}</td><td class="num">${present?fmt(q.pass_pct)+'%':'—'}</td></tr>`; }).join('');
+      return `<tr><td>${esc(sb)}</td><td><span class="pill ${present?'pill-on':'pill-off'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(q.tests):'—'}</td><td class="num">${present?fmt0(q.pass):'—'}</td><td class="num">${present?fmt0(q.fail):'—'}</td><td class="num">${present?fmt(q.pass_pct)+'%':'—'}</td></tr>`; }).join('');
     html += section('QCP Audit — All SBU (Yesterday)', `<table><tr><th>SBU</th><th>Status</th><th class="num">Tests</th><th class="num">Pass</th><th class="num">Fail</th><th class="num">Pass %</th></tr>${rows}</table><p class="notes">Yesterday counts dated QCP rows only.</p>`);
   } else {
     rows = D.sbus.map(sb => { const q = (D.modules[sb]||{}).qcp?.periods[period];
@@ -126,7 +235,7 @@ function renderAll() {
   if (period === 'yesterday') {
     rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
       const present = k && k.cards > 0;
-      return `<tr><td>${esc(sb)}</td><td><span style="display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;color:#fff;background:${present?'#0b6e4f':'#b42318'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(k.cards):'—'}</td><td class="num">${present?fmt0(k.completed):'—'}</td><td class="num">${present?fmt0(k.rejected):'—'}</td><td class="num">${present?fmt0(k.ongoing):'—'}</td></tr>`; }).join('');
+      return `<tr><td>${esc(sb)}</td><td><span class="pill ${present?'pill-on':'pill-off'}">${present?'Present':'Absent'}</span></td><td class="num">${present?fmt0(k.cards):'—'}</td><td class="num">${present?fmt0(k.completed):'—'}</td><td class="num">${present?fmt0(k.rejected):'—'}</td><td class="num">${present?fmt0(k.ongoing):'—'}</td></tr>`; }).join('');
     html += section('Kaizen — All SBU (Yesterday)', `<table><tr><th>SBU</th><th>Status</th><th class="num">Cards</th><th class="num">Completed</th><th class="num">Rejected</th><th class="num">Ongoing / other</th></tr>${rows}</table>`);
   } else {
     rows = D.sbus.map(sb => { const m=D.modules[sb]||{}; const k=m.kaizen?.periods[period];
@@ -136,11 +245,12 @@ function renderAll() {
   rows = D.sbus.map(sb => { const t=(D.modules[sb]||{}).standardization?.periods[period];
     return `<tr><td>${esc(sb)}</td><td class="num">${t&&t.topics?fmt0(t.topics):'—'}</td><td class="num">${t&&t.topics?fmt(t.avg_score):'—'}</td><td>${t&&t.last_training?t.last_training:'—'}</td></tr>`; }).join('');
   html += section('Standardization Index — All SBU', `<table><tr><th>SBU</th><th class="num">Topics entered</th><th class="num">Average score</th><th>Last training</th></tr>${rows}</table>`);
-  html += `<section><h2>Notes</h2><ul class="notes">${D.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></section>`;
-  document.getElementById('main').innerHTML = html;
+  html += notesHtml();
+  setMain(html);
 }
 
 function render() {
+  writeHash();
   document.querySelectorAll('#periods button').forEach(b => b.classList.toggle('active', b.dataset.p === period));
   document.getElementById('periodLabel').textContent =
     period === 'yesterday' ? D.yesterday :
@@ -219,8 +329,8 @@ function render() {
     `<div class="kpis">${kpi('Topics entered', fmt0(s.topics))}${kpi('Average score', fmt(s.avg_score))}
      ${kpi('Last training', s.last_training || '—')}</div>` : '<p class="nodata">No data</p>');
 
-  html += `<section><h2>Notes</h2><ul class="notes">${D.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></section>`;
-  document.getElementById('main').innerHTML = html;
+  html += notesHtml();
+  setMain(html);
 }
 render();
 </script>
