@@ -198,7 +198,7 @@ def norm_sbu(s):
     s = str(s or '').strip()
     m = {'AEL': 'AEL (Flour)', 'AEL(Flour)': 'AEL (Flour)', 'AEL (FLOUR)': 'AEL (Flour)',
          'M.Oil': 'AEL (Mustard Oil)', 'M.OIL': 'AEL (Mustard Oil)',
-         'AEL(Mustard Oil)': 'AEL (Mustard Oil)'}
+         'AEL(Mustard Oil)': 'AEL (Mustard Oil)', 'AEFML': 'AEL (Flour)'}
     if s in m:
         return m[s]
     if s.startswith('ARMCL'):
@@ -391,7 +391,7 @@ def build_agenda():
 def main():
     oee, kaizen, qcp, five_s, std = build_oee(), build_kaizen(), build_qcp(), build_5s(), build_std()
     agenda = build_agenda()
-    sbus = sorted(set(oee) | set(kaizen) | set(qcp) | set(five_s) | set(std) | {'AEFML'})
+    sbus = sorted(set(oee) | set(kaizen) | set(qcp) | set(five_s) | set(std))
     data = {
         'generated_at': datetime.now(ZoneInfo('Asia/Dhaka')).isoformat(timespec='seconds'),
         'yesterday': YEST.isoformat(),
